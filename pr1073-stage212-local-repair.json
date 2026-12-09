@@ -1,0 +1,24 @@
+{
+  "source_sha256": "3cd9210d0f8ea09ba417dd6633aee40edba7f4d9878a8022bc9244687b63e9c9",
+  "final_sha256": "16a3a8e855f5230ea228f91b832c812d41d30918b52720ccb0fa2942324f2d21",
+  "changed_parts": [
+    "ppt/slides/slide1.xml",
+    "ppt/slides/slide9.xml",
+    "ppt/slides/slide11.xml"
+  ],
+  "changed_pages": [
+    1,
+    9,
+    11
+  ],
+  "page_count": 12,
+  "method": [
+    "Reuse existing native torch and caption on cover; remove empty panel.",
+    "Restore the degree and purpose of the original immigration statement.",
+    "Add source-backed sacrifice statement and allocate height without shrinking text."
+  ],
+  "notes_fonts_and_all_other_package_parts_preserved": true,
+  "generation_logic_changed": false,
+  "multi_agent_workflow_changed": false,
+  "historical_baseline_comparison_is_not_a_causal_repair_estimate": true
+}

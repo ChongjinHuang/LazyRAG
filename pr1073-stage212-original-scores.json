@@ -1,0 +1,163 @@
+{
+  "independent_regeneration_before": {
+    "total": {
+      "weighted_arithmetic_mean_percent": 68.33333333333334,
+      "yes_count": 48,
+      "valid_count": 67,
+      "leave_one_out_analysis": {
+        "material_independent_1": {
+          "weighted_arithmetic_mean_percent": 60.41666666666667
+        },
+        "material_independent_2": {
+          "weighted_arithmetic_mean_percent": 60.41666666666667
+        },
+        "material_dependent_1": {
+          "weighted_arithmetic_mean_percent": 79.16666666666667
+        },
+        "material_dependent_2": {
+          "weighted_arithmetic_mean_percent": 81.25
+        },
+        "material_dependent_3": {
+          "weighted_arithmetic_mean_percent": 60.41666666666667
+        }
+      }
+    },
+    "material_independent_total": {
+      "weighted_arithmetic_mean_percent": 100.0,
+      "yes_count": 30,
+      "valid_count": 30,
+      "weight_percent": 40.0
+    },
+    "material_dependent_total": {
+      "weighted_arithmetic_mean_percent": 47.22222222222223,
+      "yes_count": 18,
+      "valid_count": 37,
+      "weight_percent": 60.0
+    },
+    "material_independent_class_info": {
+      "1": {
+        "score": 20.0,
+        "max_score": 20.0,
+        "yes_count": 13,
+        "valid_count": 13
+      },
+      "2": {
+        "score": 20.0,
+        "max_score": 20.0,
+        "yes_count": 17,
+        "valid_count": 17
+      }
+    },
+    "material_dependent_class_info": {
+      "1": {
+        "score": 5.0,
+        "max_score": 20.0,
+        "yes_count": 3,
+        "valid_count": 12
+      },
+      "2": {
+        "score": 3.3333333333333335,
+        "max_score": 20.0,
+        "yes_count": 2,
+        "valid_count": 12
+      },
+      "3": {
+        "score": 20.0,
+        "max_score": 20.0,
+        "yes_count": 13,
+        "valid_count": 13
+      }
+    },
+    "material_independent_weights": {
+      "1": 20.0,
+      "2": 20.0
+    },
+    "material_dependent_weights": {
+      "1": 20.0,
+      "2": 20.0,
+      "3": 20.0
+    },
+    "overall_max_total": 100.0
+  },
+  "independent_regeneration_after": {
+    "total": {
+      "weighted_arithmetic_mean_percent": 55.18853695324283,
+      "yes_count": 38,
+      "valid_count": 66,
+      "leave_one_out_analysis": {
+        "material_independent_1": {
+          "weighted_arithmetic_mean_percent": 49.754901960784316
+        },
+        "material_independent_2": {
+          "weighted_arithmetic_mean_percent": 48.39743589743589
+        },
+        "material_dependent_1": {
+          "weighted_arithmetic_mean_percent": 66.9023378582202
+        },
+        "material_dependent_2": {
+          "weighted_arithmetic_mean_percent": 64.81900452488688
+        },
+        "material_dependent_3": {
+          "weighted_arithmetic_mean_percent": 46.06900452488688
+        }
+      }
+    },
+    "material_independent_total": {
+      "weighted_arithmetic_mean_percent": 79.63800904977376,
+      "yes_count": 24,
+      "valid_count": 30,
+      "weight_percent": 40.0
+    },
+    "material_dependent_total": {
+      "weighted_arithmetic_mean_percent": 38.88888888888889,
+      "yes_count": 14,
+      "valid_count": 36,
+      "weight_percent": 60.0
+    },
+    "material_independent_class_info": {
+      "1": {
+        "score": 15.384615384615385,
+        "max_score": 20.0,
+        "yes_count": 10,
+        "valid_count": 13
+      },
+      "2": {
+        "score": 16.470588235294116,
+        "max_score": 20.0,
+        "yes_count": 14,
+        "valid_count": 17
+      }
+    },
+    "material_dependent_class_info": {
+      "1": {
+        "score": 1.6666666666666667,
+        "max_score": 20.0,
+        "yes_count": 1,
+        "valid_count": 12
+      },
+      "2": {
+        "score": 3.3333333333333335,
+        "max_score": 20.0,
+        "yes_count": 2,
+        "valid_count": 12
+      },
+      "3": {
+        "score": 18.333333333333332,
+        "max_score": 20.0,
+        "yes_count": 11,
+        "valid_count": 12
+      }
+    },
+    "material_independent_weights": {
+      "1": 20.0,
+      "2": 20.0
+    },
+    "material_dependent_weights": {
+      "1": 20.0,
+      "2": 20.0,
+      "3": 20.0
+    },
+    "overall_max_total": 100.0
+  },
+  "note": "Original scores retained; 13-slide vs 12-slide regeneration is not the same-file local repair comparison."
+}

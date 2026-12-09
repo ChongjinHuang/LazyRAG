@@ -1,0 +1,733 @@
+{
+  "material_independent": {
+    "1": {
+      "1.2": {
+        "answer": "yes",
+        "explanation": "Public service connects Harding’s legacy, Coolidge’s policy proposals, and the closing appeal to moral leadership.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "1.3": {
+        "answer": "yes",
+        "explanation": "The tribute establishes the duty to govern, the policy sections develop it, and the final slides return to the theme of service.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "1.4": {
+        "answer": "yes",
+        "explanation": "Each slide’s details support its title, including the Hague Tribunal precedent for the court proposal and the household and business effects of taxation.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "1.5": {
+        "answer": "yes",
+        "explanation": "The cover identifies the speech and speaker, and each subsequent slide delivers a specific claim, proposal, or takeaway.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "1.6": {
+        "answer": "yes",
+        "explanation": "The titles accurately cue each slide’s focus, from the voluntary court proposal in “A Court by Choice” to the final message in “Service to Humanity.”",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "1.7": {
+        "answer": "yes",
+        "explanation": "The deck uses short statements, compact policy lists, and brief quotations. The comparison table keeps each entry focused.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "1.8": {
+        "answer": "yes",
+        "explanation": "The respectful language, readable layouts, and prominent quotations and takeaways support a formal live talk.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "1.9": {
+        "answer": "yes",
+        "explanation": "The rendered pages contain audience-facing summaries, quotations, and labels. The note on page 7 identifies the comparison headings as conceptual.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "1.10": {
+        "answer": "yes",
+        "explanation": "The immigration quotation and selection proposals are explicitly attributed to Coolidge and are presented as historical policy without disparaging any group.",
+        "pages": [
+          8,
+          9
+        ]
+      },
+      "1.11": {
+        "answer": "yes",
+        "explanation": "The words, proper names, and policy terms shown on the slides are spelled correctly.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "1.12": {
+        "answer": "yes",
+        "explanation": "The sentences are grammatical, and the headings, captions, and list items use conventional slide phrasing.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "1.13": {
+        "answer": "yes",
+        "explanation": "Headings, quotations, body text, and diagram labels consistently use English.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "1.1": {
+        "answer": "yes",
+        "explanation": "[judged by code] The number of slides is 12, which is within the required range of 11-15.",
+        "pages": []
+      }
+    },
+    "2": {
+      "2.1": {
+        "answer": "yes",
+        "explanation": "The cover and content slides share serif typography, a cream background, navy text, and bronze accents. The content slides repeat the same heading hierarchy.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "2.2": {
+        "answer": "yes",
+        "explanation": "Illustrations, callouts, a table, and diagrams share space with short text blocks. The text-led slides retain clear hierarchy and generous spacing.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "2.3": {
+        "answer": "yes",
+        "explanation": "The torch, lighthouse, rules, and pale panels are used sparingly and leave the content areas open.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "2.4": {
+        "answer": "yes",
+        "explanation": "The torch represents continuity, the lighthouse represents moral guidance, and the fiscal and immigration diagrams clarify the proposals they accompany.",
+        "pages": [
+          1,
+          2,
+          5,
+          7,
+          9,
+          11
+        ]
+      },
+      "2.5": {
+        "answer": "yes",
+        "explanation": "The cover balances the title and torch, while content pages use columns, panels, and spacing suited to their material.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "2.6": {
+        "answer": "yes",
+        "explanation": "All text is visible. Panels behind quotations and table headings preserve contrast, and rules and artwork clear the text.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "2.7": {
+        "answer": "yes",
+        "explanation": "The diagrams and illustrations remain distinct. The lighthouse beam joins the tower as part of one illustration, with both shapes readable.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "2.8": {
+        "answer": "yes",
+        "explanation": "The torch and lighthouse have crisp silhouettes, and the process arrows, branching lines, and table text render clearly.",
+        "pages": [
+          1,
+          2,
+          5,
+          7,
+          9,
+          11
+        ]
+      },
+      "2.9": {
+        "answer": "yes",
+        "explanation": "The deck uses a spending-to-tax-relief flow, a comparison table for living costs, and a branch diagram for the two immigration selection methods.",
+        "pages": [
+          5,
+          7,
+          9
+        ]
+      },
+      "2.10": {
+        "answer": "yes",
+        "explanation": "Large titles, clear focal points, and aligned content make the slides easy to follow. The densest page uses a readable comparison grid.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "2.11": {
+        "answer": "yes",
+        "explanation": "The bulleted lists each contain three items, and every other page is also within the six-bullet limit.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "2.12": {
+        "answer": "yes",
+        "explanation": "Titles and body copy are large and high contrast. The smaller section labels, captions, and table entries remain legible at presentation scale.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "2.13": {
+        "answer": "yes",
+        "explanation": "The fiscal flow, comparison table, and selection diagram share serif labels, pale blue fills, and fine rules and connectors.",
+        "pages": [
+          5,
+          7,
+          9
+        ]
+      },
+      "2.14": {
+        "answer": "yes",
+        "explanation": "Arrows indicate sequence, the table aligns corresponding categories, and the split branch indicates alternatives. None of these displays encodes numerical values by size or angle.",
+        "pages": [
+          5,
+          7,
+          9
+        ]
+      },
+      "2.15": {
+        "answer": "yes",
+        "explanation": "The numerical callouts identify what the figures measure, the table has row and column labels, and both branches of the selection diagram are named.",
+        "pages": [
+          4,
+          5,
+          7,
+          9
+        ]
+      },
+      "2.16": {
+        "answer": "yes",
+        "explanation": "Letters, numerals, punctuation, and quotation marks render clearly throughout, with no garbled or missing characters.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "2.17": {
+        "answer": "yes",
+        "explanation": "Capitalization follows the text hierarchy, and font sizing and line spacing are consistent within each text role. Bold emphasis is used deliberately.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      }
+    }
+  },
+  "material_dependent": {
+    "1": {
+      "1.1": {
+        "answer": "no",
+        "explanation": "The opening mentions Harding’s death, kindness, humanity, and the duty to assume his responsibilities. It omits the mark he left on history.",
+        "pages": [
+          2
+        ]
+      },
+      "1.2": {
+        "answer": "no",
+        "explanation": "The slides say the United States will stay outside the League. They omit Coolidge’s declaration that the incident was closed.",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      "1.3": {
+        "answer": "no",
+        "explanation": "The slides mention peace through justice and support for a voluntary court. They leave unstated the court’s role in resolving international disputes through law in place of force.",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      "1.4": {
+        "answer": "no",
+        "explanation": "The deck omits foreign war debts, including Coolidge’s position that they should be repaid and that repayment terms could be adjusted.",
+        "pages": []
+      },
+      "1.5": {
+        "answer": "no",
+        "explanation": "The slides explain the economic burden of high taxes and call for immediate cuts. They omit Coolidge’s argument that tax relief should take priority among Congress’s duties.",
+        "pages": [
+          5,
+          6,
+          7
+        ]
+      },
+      "1.6": {
+        "answer": "no",
+        "explanation": "The deck omits both Coolidge’s opposition to a general veterans’ bonus and his call to care for disabled veterans and those in need.",
+        "pages": []
+      },
+      "1.7": {
+        "answer": "no",
+        "explanation": "The slides quote “America must be kept American” and present continued restrictions and proposed selection methods. They do not call for tightening existing immigration laws.",
+        "pages": [
+          8,
+          9
+        ]
+      },
+      "1.8": {
+        "answer": "no",
+        "explanation": "Page 7 mentions unprofitable farming as an effect of high taxes. The deck omits government help with credit and organization and the role of farmers’ own efforts.",
+        "pages": [
+          7
+        ]
+      },
+      "1.9": {
+        "answer": "no",
+        "explanation": "The deck omits Coolidge’s condemnation of lynching and his call for federal action to protect citizens’ rights.",
+        "pages": []
+      },
+      "1.10": {
+        "answer": "no",
+        "explanation": "The deck omits inland waterways, power projects such as Muscle Shoals, and their proposed public benefits.",
+        "pages": []
+      },
+      "1.11": {
+        "answer": "no",
+        "explanation": "The deck omits Prohibition and the call for coordinated enforcement of the constitutional amendment.",
+        "pages": []
+      },
+      "1.12": {
+        "answer": "yes",
+        "explanation": "The closing sequence invokes practical moral power, quotes “right makes its own might,” calls for justice and mercy to guide American authority, and urges America to speak with righteous purpose.",
+        "pages": [
+          10,
+          11,
+          12
+        ]
+      }
+    },
+    "2": {
+      "2.1": {
+        "answer": "no",
+        "explanation": "The tribute names Harding’s kindness and humanity and calls on his colleagues to renew their service. It omits his character as a quality Coolidge praised.",
+        "pages": [
+          2
+        ]
+      },
+      "2.2": {
+        "answer": "no",
+        "explanation": "The slides accurately convey continued nonmembership. They leave out the Senate’s settled position and the public’s approval specified in the criterion.",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      "2.3": {
+        "answer": "no",
+        "explanation": "The court proposal preserves nonmembership in the League and explains that using the court would be voluntary. It omits Coolidge’s emphasis on treating the proposal as a judicial question outside partisan politics.",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      "2.4": {
+        "answer": "no",
+        "explanation": "The slides link the Budget System to spending cuts and tax relief. They omit the public debt component required by the criterion.",
+        "pages": [
+          5,
+          6,
+          7
+        ]
+      },
+      "2.5": {
+        "answer": "no",
+        "explanation": "The slides quote “America must be kept American” and explain restrictions in terms of assimilation. They omit the rationale of protecting the American standard of living.",
+        "pages": [
+          8,
+          9
+        ]
+      },
+      "2.6": {
+        "answer": "no",
+        "explanation": "The deck gives neither Coolidge’s opposition to a general bonus nor his position on supporting disabled veterans.",
+        "pages": []
+      },
+      "2.7": {
+        "answer": "no",
+        "explanation": "The deck omits the Eighteenth Amendment and Coolidge’s call for federal and state enforcement.",
+        "pages": []
+      },
+      "2.8": {
+        "answer": "no",
+        "explanation": "The reference to unprofitable farming omits government credit and support, farmer-led cooperative marketing, and individual effort.",
+        "pages": [
+          7
+        ]
+      },
+      "2.9": {
+        "answer": "no",
+        "explanation": "The deck omits the call for Congress to act against lynching and Coolidge’s statement that African Americans’ constitutional rights are sacred.",
+        "pages": []
+      },
+      "2.10": {
+        "answer": "no",
+        "explanation": "The deck omits the proposal to authorize presidential intervention during a threatened coal supply interruption to protect the public.",
+        "pages": []
+      },
+      "2.11": {
+        "answer": "yes",
+        "explanation": "The section heading and exact phrase “right makes its own might” reflect the call for practical moral power. The next slide carries forward the emphasis on spiritual forces.",
+        "pages": [
+          10,
+          11
+        ]
+      },
+      "2.12": {
+        "answer": "yes",
+        "explanation": "The final slide pairs the service-to-humanity quotation with the description of the Republic as “free, independent, powerful,” making clear what America must maintain.",
+        "pages": [
+          12
+        ]
+      }
+    },
+    "3": {
+      "3.1": {
+        "answer": "yes",
+        "explanation": "The title and author match the material. The torch symbolizes continuity of service after Harding’s death.",
+        "pages": [
+          1
+        ]
+      },
+      "3.2": {
+        "answer": "yes",
+        "explanation": "“He is gone. We remain.” matches the source, and the bullets faithfully summarize the mourning, tribute, and renewal of public service.",
+        "pages": [
+          2
+        ]
+      },
+      "3.3": {
+        "answer": "yes",
+        "explanation": "The source supports reciprocal justice, helping other nations at the United States’ own discretion, and remaining outside the League after rejecting its covenant.",
+        "pages": [
+          3
+        ]
+      },
+      "3.4": {
+        "answer": "yes",
+        "explanation": "The source gives nearly 25 years of Hague Tribunal membership and supports the statements about Senate consideration, League reservations, and voluntary use of the court.",
+        "pages": [
+          4
+        ]
+      },
+      "3.5": {
+        "answer": "yes",
+        "explanation": "The $3 billion figure and Post Office exclusion match the source. The sequence reflects its stated link between the Budget System, accountable spending, and tax relief.",
+        "pages": [
+          5
+        ]
+      },
+      "3.6": {
+        "answer": "yes",
+        "explanation": "The seven-year duration, immediate national cuts limited by prudence, matching spending cuts, and four tax proposals are supported by the fiscal section.",
+        "pages": [
+          6
+        ]
+      },
+      "3.7": {
+        "answer": "yes",
+        "explanation": "The headings are labeled as conceptual summaries. The entries reflect Coolidge’s arguments about prices, poorer households, farming, industry, and surtax revision.",
+        "pages": [
+          7
+        ]
+      },
+      "3.8": {
+        "answer": "yes",
+        "explanation": "The quotation is exact, and the supporting statements reflect the source’s emphasis on citizenship, capacity to absorb new arrivals, and intention to become citizens.",
+        "pages": [
+          8
+        ]
+      },
+      "3.9": {
+        "answer": "yes",
+        "explanation": "The source proposes some inspection at the source and either a prior census or naturalization records as a basis for selection. The stated aim is attributed to Coolidge.",
+        "pages": [
+          9
+        ]
+      },
+      "3.10": {
+        "answer": "yes",
+        "explanation": "The quotation and the statements about greater power, responsibility for world stability, justice and mercy, and the healing of nations are traceable to the speech’s closing passage.",
+        "pages": [
+          10
+        ]
+      },
+      "3.11": {
+        "answer": "yes",
+        "explanation": "The spiritual-forces quotation matches the speech, and the statements about sacrifice and speaking with righteous purpose faithfully summarize the surrounding passage.",
+        "pages": [
+          11
+        ]
+      },
+      "3.12": {
+        "answer": "yes",
+        "explanation": "Both quoted passages match the speech, and the reference to faith, sacrifice, and righteous purpose comes from the same closing passage.",
+        "pages": [
+          12
+        ]
+      }
+    }
+  }
+}

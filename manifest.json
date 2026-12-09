@@ -274,6 +274,96 @@
       "name": "pr1073-code-scope-review.json",
       "sha256": "5a10a9871171bc4880cf3602eb53646a49260889c281381de6d9e3cee6fab996",
       "bytes": 2729
+    },
+    {
+      "name": "pr1073-comment-history.json",
+      "sha256": "8ada95d873827b6b6737c83c60f1a1d856694f99e4a7006ea0f473b859a8f324",
+      "bytes": 12265
+    },
+    {
+      "name": "pr1073-stage212-after-page001.png",
+      "sha256": "5a66a150ae7757f62c4932eb786415a4861d61effaa5c3f93278f712089d42d8",
+      "bytes": 47009
+    },
+    {
+      "name": "pr1073-stage212-after-page009.png",
+      "sha256": "bde31f43a11f6abb7dfa39f15e1b30caa718b5f9a90e314ab12a424075d3edc2",
+      "bytes": 71696
+    },
+    {
+      "name": "pr1073-stage212-after-page011.png",
+      "sha256": "eaf2694e775e87c24b3895618050bb9cf6e9cf8db4a1b1fcfae0c57ef71b4e2f",
+      "bytes": 71223
+    },
+    {
+      "name": "pr1073-stage212-before-page001.png",
+      "sha256": "73c0b1c2441dff7d3798792d61d3560f9f859ec683fe5cc1284c1a7054b27502",
+      "bytes": 38992
+    },
+    {
+      "name": "pr1073-stage212-local-repair.json",
+      "sha256": "36b679f7f5a121191fa8ec4b2e10d3ef805653b01043258fc6c8ef5131113cad",
+      "bytes": 830
+    },
+    {
+      "name": "pr1073-stage212-original-scores.json",
+      "sha256": "113bd21b11b96a0e1256363068b78d7322ce6bbb577960324e94fe58e6f00e87",
+      "bytes": 4244
+    },
+    {
+      "name": "pr1073-stage212-paired-score-report.json",
+      "sha256": "dbaae2ecd7adfd710d9d14178d731255f12b2813ebd60dcb527e3599908d1769",
+      "bytes": 3759
+    },
+    {
+      "name": "pr1073-stage212-repaired-all-pages.jpg",
+      "sha256": "b16ba5ec3cb5a0539527a42f35f80183b8b6c7d01bcd025bc9399be1210ad286",
+      "bytes": 496797
+    },
+    {
+      "name": "pr1073-stage212-repaired-score.json",
+      "sha256": "da6992b8346cd871d0f45a3baf437f360a14a33accd4ba4e3225b58ac90d79eb",
+      "bytes": 1803
+    },
+    {
+      "name": "pr1073-stage212-repaired-verdicts.json",
+      "sha256": "f78e0a9c1fa664caed82b460a5bf894fcc10b492ad6cf46c72ae7364a7f1f301",
+      "bytes": 20633
+    },
+    {
+      "name": "pr1073-stage212-repaired.pdf",
+      "sha256": "bb1da8d23aaff8bbe18703a40348c86f4d6b56fab7f9a85d2f4516a3e361390a",
+      "bytes": 152025
+    },
+    {
+      "name": "pr1073-stage212-repaired.pptx",
+      "sha256": "16a3a8e855f5230ea228f91b832c812d41d30918b52720ccb0fa2942324f2d21",
+      "bytes": 75211
+    },
+    {
+      "name": "pr1073-stage212-unmodified-score.json",
+      "sha256": "ed6c594bbb32adf0a34558089440637d45336d508f45a811234a2f6cf06f079b",
+      "bytes": 1907
+    },
+    {
+      "name": "pr1073-stage212-unmodified-verdicts.json",
+      "sha256": "8ac27a837e68f50aa6e21e1c08bde0fefdea0ff186c653ddc145aa62eacba710",
+      "bytes": 20687
+    },
+    {
+      "name": "pr1073-stage212-unmodified.pptx",
+      "sha256": "3cd9210d0f8ea09ba417dd6633aee40edba7f4d9878a8022bc9244687b63e9c9",
+      "bytes": 73699
+    }
+  ],
+  "supplemental_experiments": [
+    {
+      "name": "stage212 same-file local repair",
+      "report": "pr1073-stage212-paired-score-report.json",
+      "source_pptx_sha256": "3cd9210d0f8ea09ba417dd6633aee40edba7f4d9878a8022bc9244687b63e9c9",
+      "final_pptx_sha256": "16a3a8e855f5230ea228f91b832c812d41d30918b52720ccb0fa2942324f2d21",
+      "source_workflow_commit": "09e1f8b225d7c14b94630ba4b3a8ce92a0ffa0c9",
+      "production_head_unchanged": "84805bcbf1e7d1ad1a20fb9e5cbdcd211e12f694"
     }
   ]
 }
