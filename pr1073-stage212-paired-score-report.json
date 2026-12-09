@@ -116,6 +116,58 @@
     "One pair, not repeated net-benefit evidence.",
     "Original score 55.19 and layout 14/17 differ from fresh control 54.01 and 13/17: judge variability is visible.",
     "Repaired score 65.00 remains below earlier independently regenerated baseline 68.33.",
-    "No changes to production code, image generation or multi-agent delegation."
+    "No changes to production code, image generation or multi-agent delegation.",
+    "The +10.99 observed score difference includes possible judge variability and must not all be attributed to repair."
+  ],
+  "possible_judge_variability": [
+    {
+      "criterion": "material_independent/1/1.10",
+      "note": "The historical slogan on page 8 is unchanged, but verdict changed no→yes.",
+      "before": {
+        "answer": "no",
+        "explanation": "Page 8 prominently quotes “America must be kept American” as the rationale for restricting admissions. The slide attributes the exclusionary rhetoric to Coolidge, and the rhetoric remains part of the displayed content.",
+        "pages": [
+          8
+        ]
+      },
+      "after": {
+        "answer": "yes",
+        "explanation": "The immigration quotation and selection proposals are explicitly attributed to Coolidge and are presented as historical policy without disparaging any group.",
+        "pages": [
+          8,
+          9
+        ]
+      }
+    },
+    {
+      "criterion": "material_independent/2/2.2",
+      "note": "Prior failure cites unchanged pages 6 and 8; stylistic verdict changed no→yes.",
+      "before": {
+        "answer": "no",
+        "explanation": "Page 6 relies on a full-width prose callout and four text cells. Page 8 similarly relies on a large quotation and three prose blocks, with a rule as its only graphic accent.",
+        "pages": [
+          6,
+          8
+        ]
+      },
+      "after": {
+        "answer": "yes",
+        "explanation": "Illustrations, callouts, a table, and diagrams share space with short text blocks. The text-led slides retain clear hierarchy and generous spacing.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      }
+    }
   ]
 }
