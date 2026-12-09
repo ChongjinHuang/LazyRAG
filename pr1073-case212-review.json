@@ -1,0 +1,98 @@
+{
+  "case": 212,
+  "source_commit": "8dc0511b13f395f1e371bdcd4a08af3ec178f70e",
+  "pptx_sha256": "43c075728415beed51dd00f86cfb62773abc39c38bb517e17c9e73c78de89634",
+  "geometry_aid_issues": 0,
+  "geometry_warnings": [],
+  "independent_pixel_status": "passed",
+  "pages": [
+    {
+      "page": 1,
+      "status": "passed",
+      "issues": [],
+      "observation": "The title, author line, and both body paragraphs are fully visible and clear of the right-side band."
+    },
+    {
+      "page": 2,
+      "status": "passed",
+      "issues": [],
+      "observation": "The quotation, attribution, and body text are legible. The torch illustration and its two-line caption fit within the panel."
+    },
+    {
+      "page": 3,
+      "status": "passed",
+      "issues": [],
+      "observation": "All text fits within the blue callout, and the lower paragraphs remain clear of the vertical divider."
+    },
+    {
+      "page": 4,
+      "status": "passed",
+      "issues": [],
+      "observation": "The row labels are clearly separated from their explanations, and the arbitration callout is fully visible."
+    },
+    {
+      "page": 5,
+      "status": "passed",
+      "issues": [],
+      "observation": "Both statistic blocks are legible. The local-tax note sits near the bottom of the blue callout and is fully visible."
+    },
+    {
+      "page": 6,
+      "status": "passed",
+      "issues": [],
+      "observation": "Both comparison panels contain their headings and body text, and the connector stays clear of the text."
+    },
+    {
+      "page": 7,
+      "status": "passed",
+      "issues": [],
+      "observation": "The three policy columns, flowchart labels and arrows, and surtax revenue note are fully readable."
+    },
+    {
+      "page": 8,
+      "status": "passed",
+      "issues": [],
+      "observation": "The quotation and attribution fit inside the shaded panel, and both paragraphs below are fully visible."
+    },
+    {
+      "page": 9,
+      "status": "passed",
+      "issues": [],
+      "observation": "Both option labels fit within their boxes, the centered “or” is unobstructed, and the stated aim is fully visible."
+    },
+    {
+      "page": 10,
+      "status": "passed",
+      "issues": [],
+      "observation": "The introductory paragraph and both callouts are fully readable. The arrow sits clear of both panels."
+    },
+    {
+      "page": 11,
+      "status": "passed",
+      "issues": [],
+      "observation": "The quotation, attribution, and body paragraphs are legible. The lighthouse illustration and both caption lines are fully visible."
+    },
+    {
+      "page": 12,
+      "status": "passed",
+      "issues": [],
+      "observation": "The white text, including the enlarged final phrase, fits inside the dark panel. Both closing statements are clear."
+    }
+  ],
+  "selected_views": [
+    {
+      "page": 1,
+      "label": "Harding纪念正文，peace more secure.完整可见",
+      "image": "pr1073-case212-page001.png",
+      "sha256": "1aafb950bbf189495a7839602c5b8aa247261dd07a3886c65255c507640ee66a"
+    },
+    {
+      "page": 2,
+      "label": "承接责任的两段正文留有清晰间隔",
+      "image": "pr1073-case212-page002.png",
+      "sha256": "7d6050dce1e72ee50b30d040336d594f8074dbe7eb3782110a9b4e29e90b0e52"
+    }
+  ],
+  "renderer": "LibreOfficeDev 26.8.0.0.alpha0 on the same local font environment",
+  "independent_review_model": "gpt-6.2-sol"
+}

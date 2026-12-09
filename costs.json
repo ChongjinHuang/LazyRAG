@@ -1,0 +1,83 @@
+[
+  {
+    "case": 212,
+    "workflow_wall_seconds": 1209.936,
+    "requests_including_connection_probes": 246,
+    "workflow_tokens": {
+      "input_tokens": 18486300,
+      "cached_input_tokens": 18095360,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 73330,
+      "reasoning_output_tokens": 12140,
+      "total_tokens": 18559630,
+      "uncached_input_tokens": 390940
+    },
+    "independent_visual_review_seconds": 24.106,
+    "independent_visual_review_usage": [
+      {
+        "input_tokens": 39247,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 802,
+        "reasoning_output_tokens": 176
+      }
+    ],
+    "evidence_render_seconds": 4.392225,
+    "provider_bill": null,
+    "same_five_step_delegation_verified": true
+  },
+  {
+    "case": 71,
+    "workflow_wall_seconds": 1848.65,
+    "requests_including_connection_probes": 285,
+    "workflow_tokens": {
+      "input_tokens": 24627964,
+      "cached_input_tokens": 24042752,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 97813,
+      "reasoning_output_tokens": 18409,
+      "total_tokens": 24725777,
+      "uncached_input_tokens": 585212
+    },
+    "independent_visual_review_seconds": 89.446,
+    "independent_visual_review_usage": [
+      {
+        "input_tokens": 255508,
+        "cached_input_tokens": 203776,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2844,
+        "reasoning_output_tokens": 1000
+      }
+    ],
+    "evidence_render_seconds": 5.29223,
+    "provider_bill": null,
+    "same_five_step_delegation_verified": true
+  },
+  {
+    "case": 145,
+    "workflow_wall_seconds": 1570.849,
+    "requests_including_connection_probes": 260,
+    "workflow_tokens": {
+      "input_tokens": 18898163,
+      "cached_input_tokens": 18406784,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 81006,
+      "reasoning_output_tokens": 13131,
+      "total_tokens": 18979169,
+      "uncached_input_tokens": 491379
+    },
+    "independent_visual_review_seconds": 41.4,
+    "independent_visual_review_usage": [
+      {
+        "input_tokens": 50023,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1402,
+        "reasoning_output_tokens": 516
+      }
+    ],
+    "evidence_render_seconds": 5.509491,
+    "provider_bill": null,
+    "same_five_step_delegation_verified": true
+  }
+]

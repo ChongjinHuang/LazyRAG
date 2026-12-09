@@ -1,0 +1,161 @@
+{
+  "source_commit": "8dc0511b13f395f1e371bdcd4a08af3ec178f70e",
+  "format": "native_pptx",
+  "model": "gpt-6.2-sol/high",
+  "original_input_revision": "3c6e01f563165d3a364a459f9777cd7286f42cd8",
+  "scope": "Same-question reruns using original public inputs; final published PPTX renders. Historical original PPTX files unavailable.",
+  "cases": [
+    {
+      "ordinal": 212,
+      "case_id": "talk/US_presidential_speech/04",
+      "slides": 12,
+      "pptx_sha256": "43c075728415beed51dd00f86cfb62773abc39c38bb517e17c9e73c78de89634",
+      "selected_views": [
+        {
+          "page": 1,
+          "label": "Harding纪念正文，peace more secure.完整可见",
+          "image": "pr1073-case212-page001.png",
+          "sha256": "1aafb950bbf189495a7839602c5b8aa247261dd07a3886c65255c507640ee66a"
+        },
+        {
+          "page": 2,
+          "label": "承接责任的两段正文留有清晰间隔",
+          "image": "pr1073-case212-page002.png",
+          "sha256": "7d6050dce1e72ee50b30d040336d594f8074dbe7eb3782110a9b4e29e90b0e52"
+        }
+      ],
+      "geometry_aid_issues": 0,
+      "independent_pixel_status": "passed"
+    },
+    {
+      "ordinal": 71,
+      "case_id": "academia/NeurIPS_2024/AgentBoard_An_Analytical_Evaluation_Board_of_Multi-turn_LLM_Agents",
+      "slides": 18,
+      "pptx_sha256": "9b5d2ee67100d99f6936f62c319a5ddd7388cac7137c7efc9736d5815e786d9d",
+      "selected_views": [
+        {
+          "page": 15,
+          "label": "规划/交互步数曲线；右栏两段文字分离",
+          "image": "pr1073-case071-page015.png",
+          "sha256": "63f7eee7ce4e6735c76c0dab491ee946b7378fcd51f012fd0a736a82de7dbb45"
+        },
+        {
+          "page": 14,
+          "label": "保留失败证据：雷达图内侧刻度与曲线遮挡，needs_revision",
+          "image": "pr1073-case071-page014.png",
+          "sha256": "66c2abf3611c36a59231f9724a2fd7c3a306766954bdd25701800051b4b17aa1"
+        }
+      ],
+      "geometry_aid_issues": 25,
+      "independent_pixel_status": "needs_revision"
+    },
+    {
+      "ordinal": 145,
+      "case_id": "economics/World_Bank_GPE/GPE_Jan_2025",
+      "slides": 18,
+      "pptx_sha256": "f931b05e2747901e6f5cd56306e2b44086322081f4f669a612dfadd880818c7b",
+      "selected_views": [
+        {
+          "page": 14,
+          "label": "增长顺风转逆风；正文和说明分离，无提示框遮住正文",
+          "image": "pr1073-case145-page014.png",
+          "sha256": "3051b88a1eb8b22479286abc9e5caa0a578f466b28f11e473d92adb11e11e2f6"
+        }
+      ],
+      "geometry_aid_issues": 22,
+      "independent_pixel_status": "passed"
+    }
+  ],
+  "files": [
+    {
+      "name": "pr1073-case071-all-pages.jpg",
+      "sha256": "7d7c3b4c694f63885ed52c008e68a1bdadbd245473ac69cb09455b60703eb6e4",
+      "bytes": 955465
+    },
+    {
+      "name": "pr1073-case071-final.pptx",
+      "sha256": "9b5d2ee67100d99f6936f62c319a5ddd7388cac7137c7efc9736d5815e786d9d",
+      "bytes": 760226
+    },
+    {
+      "name": "pr1073-case071-page014.png",
+      "sha256": "66c2abf3611c36a59231f9724a2fd7c3a306766954bdd25701800051b4b17aa1",
+      "bytes": 461773
+    },
+    {
+      "name": "pr1073-case071-page015.png",
+      "sha256": "63f7eee7ce4e6735c76c0dab491ee946b7378fcd51f012fd0a736a82de7dbb45",
+      "bytes": 458828
+    },
+    {
+      "name": "pr1073-case071-render.pdf",
+      "sha256": "d6c1d336f701b6913b20d44128cde5322b4d00ebcb6db3880c74e18df6627ac2",
+      "bytes": 895569
+    },
+    {
+      "name": "pr1073-case071-review.json",
+      "sha256": "0b218500e6384ac1bbd6fde292e0028d6e2f45d57067b395a6cee5056181f848",
+      "bytes": 13447
+    },
+    {
+      "name": "pr1073-case145-all-pages.jpg",
+      "sha256": "a02c74bd77bb8c2ae41edbcadf78b7531d9796df973c067a57a1c1607221858f",
+      "bytes": 978105
+    },
+    {
+      "name": "pr1073-case145-final.pptx",
+      "sha256": "f931b05e2747901e6f5cd56306e2b44086322081f4f669a612dfadd880818c7b",
+      "bytes": 298917
+    },
+    {
+      "name": "pr1073-case145-page014.png",
+      "sha256": "3051b88a1eb8b22479286abc9e5caa0a578f466b28f11e473d92adb11e11e2f6",
+      "bytes": 191094
+    },
+    {
+      "name": "pr1073-case145-render.pdf",
+      "sha256": "1d06c329f0c709bf16077471e83bc83282fd02a7b7a5d4da0bff41e428041e8a",
+      "bytes": 439459
+    },
+    {
+      "name": "pr1073-case145-review.json",
+      "sha256": "9aac8219ef24cee1df2fd661503455c994275c6f3dc3c1b2c6139c2669ae23e4",
+      "bytes": 11962
+    },
+    {
+      "name": "pr1073-case212-all-pages.jpg",
+      "sha256": "e67e17f1c8dde12cd8fec8d61d967ca5c6a828ccdbd72a28d1a4a269259e4732",
+      "bytes": 510402
+    },
+    {
+      "name": "pr1073-case212-final.pptx",
+      "sha256": "43c075728415beed51dd00f86cfb62773abc39c38bb517e17c9e73c78de89634",
+      "bytes": 74145
+    },
+    {
+      "name": "pr1073-case212-page001.png",
+      "sha256": "1aafb950bbf189495a7839602c5b8aa247261dd07a3886c65255c507640ee66a",
+      "bytes": 66660
+    },
+    {
+      "name": "pr1073-case212-page002.png",
+      "sha256": "7d6050dce1e72ee50b30d040336d594f8074dbe7eb3782110a9b4e29e90b0e52",
+      "bytes": 99589
+    },
+    {
+      "name": "pr1073-case212-render.pdf",
+      "sha256": "16f8e1ed72e189c70d1937470ee4361e673b5420776f1bee93cf1c9fc4e745d8",
+      "bytes": 163606
+    },
+    {
+      "name": "pr1073-case212-review.json",
+      "sha256": "bc08cfe7127837bf9e86ab3480905c42a91ad9bb922110a2e08f7f5c0293411a",
+      "bytes": 3402
+    },
+    {
+      "name": "costs.json",
+      "sha256": "0321158ef1b727c5f4bd2360a1a1584fbb3b1e03a4208eeec1b77a0840083249",
+      "bytes": 2392
+    }
+  ]
+}

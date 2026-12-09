@@ -1,0 +1,406 @@
+{
+  "case": 71,
+  "source_commit": "8dc0511b13f395f1e371bdcd4a08af3ec178f70e",
+  "pptx_sha256": "9b5d2ee67100d99f6936f62c319a5ddd7388cac7137c7efc9736d5815e786d9d",
+  "geometry_aid_issues": 25,
+  "geometry_warnings": [
+    {
+      "page": 4,
+      "issues": [
+        {
+          "shape_ids": [
+            7
+          ],
+          "kind": "rendered_text_overflow",
+          "problem": "Rendered text extends outside its allocated box: 'subgoal short can both receive “failure.”'",
+          "fix": "Allocate the actual rendered text height/width and reflow neighbouring blocks."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "issues": [
+        {
+          "shape_ids": [
+            7
+          ],
+          "kind": "rendered_text_overflow",
+          "problem": "Rendered text extends outside its allocated box: 'partially observable environments.'",
+          "fix": "Allocate the actual rendered text height/width and reflow neighbouring blocks."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "issues": [
+        {
+          "shape_ids": [
+            3
+          ],
+          "kind": "rendered_text_overflow",
+          "problem": "Rendered text extends outside its allocated box: 'Web'",
+          "fix": "Allocate the actual rendered text height/width and reflow neighbouring blocks."
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "issues": [
+        {
+          "shape_ids": [
+            3
+          ],
+          "kind": "rendered_text_overflow",
+          "problem": "Rendered text extends outside its allocated box: 'Tool'",
+          "fix": "Allocate the actual rendered text height/width and reflow neighbouring blocks."
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "issues": [
+        {
+          "shape_ids": [
+            11
+          ],
+          "kind": "rendered_text_overflow",
+          "problem": "Rendered text extends outside its allocated box: 'Task and action conventions'",
+          "fix": "Allocate the actual rendered text height/width and reflow neighbouring blocks."
+        },
+        {
+          "shape_ids": [
+            15
+          ],
+          "kind": "rendered_text_overflow",
+          "problem": "Rendered text extends outside its allocated box: 'Target outcome'",
+          "fix": "Allocate the actual rendered text height/width and reflow neighbouring blocks."
+        },
+        {
+          "shape_ids": [
+            19
+          ],
+          "kind": "rendered_text_overflow",
+          "problem": "Rendered text extends outside its allocated box: 'Current text from the environment'",
+          "fix": "Allocate the actual rendered text height/width and reflow neighbouring blocks."
+        },
+        {
+          "shape_ids": [
+            29
+          ],
+          "kind": "rendered_text_overflow",
+          "problem": "Rendered text extends outside its allocated box: 'Generates the next'",
+          "fix": "Allocate the actual rendered text height/width and reflow neighbouring blocks."
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "issues": [
+        {
+          "shape_ids": [
+            7
+          ],
+          "kind": "rendered_text_overflow",
+          "problem": "Rendered text extends outside its allocated box: 'Progress rate'",
+          "fix": "Allocate the actual rendered text height/width and reflow neighbouring blocks."
+        },
+        {
+          "shape_ids": [
+            26
+          ],
+          "kind": "rendered_text_overflow",
+          "problem": "Rendered text extends outside its allocated box: 'target spreadsheet cells.'",
+          "fix": "Allocate the actual rendered text height/width and reflow neighbouring blocks."
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "issues": [
+        {
+          "shape_ids": [
+            6
+          ],
+          "kind": "rendered_text_overflow",
+          "problem": "Rendered text extends outside its allocated box: 'chat versions for open-weight models.'",
+          "fix": "Allocate the actual rendered text height/width and reflow neighbouring blocks."
+        },
+        {
+          "shape_ids": [
+            23
+          ],
+          "kind": "rendered_text_overflow",
+          "problem": "Rendered text extends outside its allocated box: 'exceeds its success rate.'",
+          "fix": "Allocate the actual rendered text height/width and reflow neighbouring blocks."
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "issues": [
+        {
+          "shape_ids": [
+            7
+          ],
+          "kind": "rendered_text_overflow",
+          "problem": "Rendered text extends outside its allocated box: 'Llama2-13b'",
+          "fix": "Allocate the actual rendered text height/width and reflow neighbouring blocks."
+        },
+        {
+          "shape_ids": [
+            14
+          ],
+          "kind": "rendered_text_overflow",
+          "problem": "Rendered text extends outside its allocated box: 'CodeLlama-13b in both comparisons.'",
+          "fix": "Allocate the actual rendered text height/width and reflow neighbouring blocks."
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "issues": [
+        {
+          "shape_ids": [
+            19
+          ],
+          "kind": "rendered_text_overflow",
+          "problem": "Rendered text extends outside its allocated box: '10'",
+          "fix": "Allocate the actual rendered text height/width and reflow neighbouring blocks."
+        },
+        {
+          "shape_ids": [
+            18
+          ],
+          "kind": "rendered_text_overflow",
+          "problem": "Rendered text extends outside its allocated box: 'and WebShop trajectories.'",
+          "fix": "Allocate the actual rendered text height/width and reflow neighbouring blocks."
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "issues": [
+        {
+          "shape_ids": [
+            10
+          ],
+          "kind": "rendered_text_overflow",
+          "problem": "Rendered text extends outside its allocated box: 'DeepSeek-67b'",
+          "fix": "Allocate the actual rendered text height/width and reflow neighbouring blocks."
+        },
+        {
+          "shape_ids": [
+            15
+          ],
+          "kind": "rendered_text_overflow",
+          "problem": "Rendered text extends outside its allocated box: 'GPT-4'",
+          "fix": "Allocate the actual rendered text height/width and reflow neighbouring blocks."
+        },
+        {
+          "shape_ids": [
+            12
+          ],
+          "kind": "rendered_text_overflow",
+          "problem": "Rendered text extends outside its allocated box: '0'",
+          "fix": "Allocate the actual rendered text height/width and reflow neighbouring blocks."
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "issues": [
+        {
+          "shape_ids": [
+            13
+          ],
+          "kind": "rendered_text_overflow",
+          "problem": "Rendered text extends outside its allocated box: 'conditions.'",
+          "fix": "Allocate the actual rendered text height/width and reflow neighbouring blocks."
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "issues": [
+        {
+          "shape_ids": [
+            11
+          ],
+          "kind": "rendered_text_overflow",
+          "problem": "Rendered text extends outside its allocated box: 'Panel case: Jericho / zenon'",
+          "fix": "Allocate the actual rendered text height/width and reflow neighbouring blocks."
+        },
+        {
+          "shape_ids": [
+            29
+          ],
+          "kind": "rendered_text_overflow",
+          "problem": "Rendered text extends outside its allocated box: 'gadgets as a likely cause.'",
+          "fix": "Allocate the actual rendered text height/width and reflow neighbouring blocks."
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "issues": [
+        {
+          "shape_ids": [
+            6
+          ],
+          "kind": "rendered_text_overflow",
+          "problem": "Rendered text extends outside its allocated box: 'Human annotation'",
+          "fix": "Allocate the actual rendered text height/width and reflow neighbouring blocks."
+        },
+        {
+          "shape_ids": [
+            9
+          ],
+          "kind": "rendered_text_overflow",
+          "problem": "Rendered text extends outside its allocated box: 'Environment scope'",
+          "fix": "Allocate the actual rendered text height/width and reflow neighbouring blocks."
+        },
+        {
+          "shape_ids": [
+            12
+          ],
+          "kind": "rendered_text_overflow",
+          "problem": "Rendered text extends outside its allocated box: 'Future work'",
+          "fix": "Allocate the actual rendered text height/width and reflow neighbouring blocks."
+        }
+      ]
+    }
+  ],
+  "independent_pixel_status": "needs_revision",
+  "pages": [
+    {
+      "page": 1,
+      "status": "passed",
+      "issues": [],
+      "observation": "The two-line title, author list, contribution note, and venue line are fully visible."
+    },
+    {
+      "page": 2,
+      "status": "passed",
+      "issues": [],
+      "observation": "All four agenda items are readable and clear of the bullets and title rule."
+    },
+    {
+      "page": 3,
+      "status": "passed",
+      "issues": [],
+      "observation": "The bullets, maze labels, and feedback loop are readable. Connector lines stay clear of the text."
+    },
+    {
+      "page": 4,
+      "status": "passed",
+      "issues": [],
+      "observation": "The bullets and trajectory diagram are readable, including the goal label and failure callout."
+    },
+    {
+      "page": 5,
+      "status": "passed",
+      "issues": [],
+      "observation": "The headline counts, diagram labels, and bottom takeaway are fully visible."
+    },
+    {
+      "page": 6,
+      "status": "passed",
+      "issues": [],
+      "observation": "The table headers, task descriptions, and progress samples are readable within their columns."
+    },
+    {
+      "page": 7,
+      "status": "passed",
+      "issues": [],
+      "observation": "Both table rows are readable. The wrapped profit calculation heading fits above its example."
+    },
+    {
+      "page": 8,
+      "status": "passed",
+      "issues": [],
+      "observation": "The loop labels and descriptions fit inside their boxes, and the return connector clears the text."
+    },
+    {
+      "page": 9,
+      "status": "passed",
+      "issues": [],
+      "observation": "Both equations, including their subscripts and limits, are legible. The example sequence fits within its boxes."
+    },
+    {
+      "page": 10,
+      "status": "passed",
+      "issues": [],
+      "observation": "All eight scatterplots are visible, with readable titles, legends, tick labels, and shared axis descriptions."
+    },
+    {
+      "page": 11,
+      "status": "passed",
+      "issues": [],
+      "observation": "The model labels, bar-end values, axis ticks, legend, and takeaway are fully visible."
+    },
+    {
+      "page": 12,
+      "status": "passed",
+      "issues": [],
+      "observation": "The chart labels and table entries are readable, with clear separation between the two columns."
+    },
+    {
+      "page": 13,
+      "status": "passed",
+      "issues": [],
+      "observation": "Both charts and their numeric labels are readable, and the notes below the right chart fit without overlap."
+    },
+    {
+      "page": 14,
+      "status": "needs_revision",
+      "issues": [
+        {
+          "problem": "Plotted lines and markers obscure the inner radial tick labels.",
+          "location": "Horizontal scale immediately to the right of the center in each radar chart.",
+          "evidence": "At the supplied resolution, the inner ticks disappear into overlapping colored traces and markers, particularly around 10 in the proprietary panel and 4 in the open-weight panel. Outer labels such as 50 and 20 remain readable."
+        }
+      ],
+      "observation": "The grounding bar chart, radar legends, and explanatory text are readable. The obstruction affects the inner radial scales."
+    },
+    {
+      "page": 15,
+      "status": "passed",
+      "issues": [],
+      "observation": "All four plot panels, their axis labels, the shared legend, the side commentary, and the difficulty table are visible."
+    },
+    {
+      "page": 16,
+      "status": "passed",
+      "issues": [],
+      "observation": "Both diagram rows have readable labels and clear connectors. The closing paragraph sits below the boxes."
+    },
+    {
+      "page": 17,
+      "status": "passed",
+      "issues": [],
+      "observation": "All three labels and their accompanying paragraphs are readable, with clear spacing at each divider."
+    },
+    {
+      "page": 18,
+      "status": "passed",
+      "issues": [],
+      "observation": "Both concluding paragraphs are fully visible, and the accent rule sits clear of the text."
+    }
+  ],
+  "selected_views": [
+    {
+      "page": 15,
+      "label": "规划/交互步数曲线；右栏两段文字分离",
+      "image": "pr1073-case071-page015.png",
+      "sha256": "63f7eee7ce4e6735c76c0dab491ee946b7378fcd51f012fd0a736a82de7dbb45"
+    },
+    {
+      "page": 14,
+      "label": "保留失败证据：雷达图内侧刻度与曲线遮挡，needs_revision",
+      "image": "pr1073-case071-page014.png",
+      "sha256": "66c2abf3611c36a59231f9724a2fd7c3a306766954bdd25701800051b4b17aa1"
+    }
+  ],
+  "renderer": "LibreOfficeDev 26.8.0.0.alpha0 on the same local font environment",
+  "independent_review_model": "gpt-6.2-sol"
+}

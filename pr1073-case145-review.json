@@ -1,0 +1,375 @@
+{
+  "case": 145,
+  "source_commit": "8dc0511b13f395f1e371bdcd4a08af3ec178f70e",
+  "pptx_sha256": "f931b05e2747901e6f5cd56306e2b44086322081f4f669a612dfadd880818c7b",
+  "geometry_aid_issues": 22,
+  "geometry_warnings": [
+    {
+      "page": 2,
+      "issues": [
+        {
+          "shape_ids": [
+            4
+          ],
+          "kind": "rendered_text_overflow",
+          "problem": "Rendered text extends outside its allocated box: 'what sustained development needs.'",
+          "fix": "Allocate the actual rendered text height/width and reflow neighbouring blocks."
+        },
+        {
+          "shape_ids": [
+            18
+          ],
+          "kind": "rendered_text_overflow",
+          "problem": "Rendered text extends outside its allocated box: '2025'",
+          "fix": "Allocate the actual rendered text height/width and reflow neighbouring blocks."
+        },
+        {
+          "shape_ids": [
+            16
+          ],
+          "kind": "rendered_text_overflow",
+          "problem": "Rendered text extends outside its allocated box: 'vulnerable economies.'",
+          "fix": "Allocate the actual rendered text height/width and reflow neighbouring blocks."
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "issues": [
+        {
+          "shape_ids": [
+            7
+          ],
+          "kind": "rendered_text_overflow",
+          "problem": "Rendered text extends outside its allocated box: '2024'",
+          "fix": "Allocate the actual rendered text height/width and reflow neighbouring blocks."
+        },
+        {
+          "shape_ids": [
+            11
+          ],
+          "kind": "rendered_text_overflow",
+          "problem": "Rendered text extends outside its allocated box: '2.7%'",
+          "fix": "Allocate the actual rendered text height/width and reflow neighbouring blocks."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "issues": [
+        {
+          "shape_ids": [
+            4
+          ],
+          "kind": "rendered_text_overflow",
+          "problem": "Rendered text extends outside its allocated box: 'below 2% in advanced economies.'",
+          "fix": "Allocate the actual rendered text height/width and reflow neighbouring blocks."
+        },
+        {
+          "shape_ids": [
+            16
+          ],
+          "kind": "rendered_text_overflow",
+          "problem": "Rendered text extends outside its allocated box: 'World'",
+          "fix": "Allocate the actual rendered text height/width and reflow neighbouring blocks."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "issues": [
+        {
+          "shape_ids": [
+            10
+          ],
+          "kind": "rendered_text_overflow",
+          "problem": "Rendered text extends outside its allocated box: 'Escalating tensions can disrupt trade, finance and commodity markets,'",
+          "fix": "Allocate the actual rendered text height/width and reflow neighbouring blocks."
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "issues": [
+        {
+          "shape_ids": [
+            4
+          ],
+          "kind": "rendered_text_overflow",
+          "problem": "Rendered text extends outside its allocated box: 'Progress in reducing extreme poverty has stalled or reversed in low-income countries.'",
+          "fix": "Allocate the actual rendered text height/width and reflow neighbouring blocks."
+        },
+        {
+          "shape_ids": [
+            18
+          ],
+          "kind": "rendered_text_overflow",
+          "problem": "Rendered text extends outside its allocated box: 'Low-income'",
+          "fix": "Allocate the actual rendered text height/width and reflow neighbouring blocks."
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "issues": [
+        {
+          "shape_ids": [
+            18
+          ],
+          "kind": "rendered_text_overflow",
+          "problem": "Rendered text extends outside its allocated box: '2025'",
+          "fix": "Allocate the actual rendered text height/width and reflow neighbouring blocks."
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "issues": [
+        {
+          "shape_ids": [
+            13
+          ],
+          "kind": "rendered_text_overflow",
+          "problem": "Rendered text extends outside its allocated box: 'forecast'",
+          "fix": "Allocate the actual rendered text height/width and reflow neighbouring blocks."
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "issues": [
+        {
+          "shape_ids": [
+            13
+          ],
+          "kind": "rendered_text_overflow",
+          "problem": "Rendered text extends outside its allocated box: '2024'",
+          "fix": "Allocate the actual rendered text height/width and reflow neighbouring blocks."
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "issues": [
+        {
+          "shape_ids": [
+            18
+          ],
+          "kind": "rendered_text_overflow",
+          "problem": "Rendered text extends outside its allocated box: '2025'",
+          "fix": "Allocate the actual rendered text height/width and reflow neighbouring blocks."
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "issues": [
+        {
+          "shape_ids": [
+            18
+          ],
+          "kind": "rendered_text_overflow",
+          "problem": "Rendered text extends outside its allocated box: '2025'",
+          "fix": "Allocate the actual rendered text height/width and reflow neighbouring blocks."
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "issues": [
+        {
+          "shape_ids": [
+            17
+          ],
+          "kind": "rendered_text_overflow",
+          "problem": "Rendered text extends outside its allocated box: 'economies.'",
+          "fix": "Allocate the actual rendered text height/width and reflow neighbouring blocks."
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "issues": [
+        {
+          "shape_ids": [
+            7
+          ],
+          "kind": "rendered_text_overflow",
+          "problem": "Rendered text extends outside its allocated box: 'since 2000.'",
+          "fix": "Allocate the actual rendered text height/width and reflow neighbouring blocks."
+        },
+        {
+          "shape_ids": [
+            14
+          ],
+          "kind": "rendered_text_overflow",
+          "problem": "Rendered text extends outside its allocated box: 'back growth.'",
+          "fix": "Allocate the actual rendered text height/width and reflow neighbouring blocks."
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "issues": [
+        {
+          "shape_ids": [
+            4
+          ],
+          "kind": "rendered_text_overflow",
+          "problem": "Rendered text extends outside its allocated box: 'measures to strengthen stability and long-term growth.'",
+          "fix": "Allocate the actual rendered text height/width and reflow neighbouring blocks."
+        },
+        {
+          "shape_ids": [
+            12
+          ],
+          "kind": "rendered_text_overflow",
+          "problem": "Rendered text extends outside its allocated box: 'Mobilize funding for emissions'",
+          "fix": "Allocate the actual rendered text height/width and reflow neighbouring blocks."
+        },
+        {
+          "shape_ids": [
+            17
+          ],
+          "kind": "rendered_text_overflow",
+          "problem": "Rendered text extends outside its allocated box: 'Invest in education and health,'",
+          "fix": "Allocate the actual rendered text height/width and reflow neighbouring blocks."
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "issues": [
+        {
+          "shape_ids": [
+            6
+          ],
+          "kind": "rendered_text_overflow",
+          "problem": "Rendered text extends outside its allocated box: 'Bank.'",
+          "fix": "Allocate the actual rendered text height/width and reflow neighbouring blocks."
+        }
+      ]
+    }
+  ],
+  "independent_pixel_status": "passed",
+  "pages": [
+    {
+      "page": 1,
+      "status": "passed",
+      "issues": [],
+      "observation": "The title, subtitle, and publisher line are fully visible and clear of the decorative elements."
+    },
+    {
+      "page": 2,
+      "status": "passed",
+      "issues": [],
+      "observation": "The chart labels are readable, and the three commentary blocks clear their divider lines."
+    },
+    {
+      "page": 3,
+      "status": "passed",
+      "issues": [],
+      "observation": "The quotation and attribution are fully visible, and the two right-column paragraphs are clearly separated."
+    },
+    {
+      "page": 4,
+      "status": "passed",
+      "issues": [],
+      "observation": "The table and adjacent paragraphs are readable. The inflation chart’s axes, legend, and caption are intact."
+    },
+    {
+      "page": 5,
+      "status": "passed",
+      "issues": [],
+      "observation": "The grouped chart’s values, category labels, and legend are fully visible."
+    },
+    {
+      "page": 6,
+      "status": "passed",
+      "issues": [],
+      "observation": "All three row headings and descriptions fit within their rows and clear the separators."
+    },
+    {
+      "page": 7,
+      "status": "passed",
+      "issues": [],
+      "observation": "The horizontal chart’s labels and legend are readable, and both poverty callouts fit inside the shaded panel."
+    },
+    {
+      "page": 8,
+      "status": "passed",
+      "issues": [],
+      "observation": "The East Asia and Pacific chart labels are legible, and the commentary stays clear of the divider lines."
+    },
+    {
+      "page": 9,
+      "status": "passed",
+      "issues": [],
+      "observation": "The Europe and Central Asia chart values and year labels are readable, and all three commentary blocks fit."
+    },
+    {
+      "page": 10,
+      "status": "passed",
+      "issues": [],
+      "observation": "The chart labels and the commentary on Argentina, Brazil and Mexico, and trade risk are fully visible."
+    },
+    {
+      "page": 11,
+      "status": "passed",
+      "issues": [],
+      "observation": "The chart is legible, and the three-line production-cuts paragraph clears the separator below it."
+    },
+    {
+      "page": 12,
+      "status": "passed",
+      "issues": [],
+      "observation": "The values above the tallest bars are fully visible, and the household-demand paragraph fits in the final block."
+    },
+    {
+      "page": 13,
+      "status": "passed",
+      "issues": [],
+      "observation": "The chart labels are readable, and the commodity-exporter, public-finance, and poverty paragraphs clear the separators."
+    },
+    {
+      "page": 14,
+      "status": "passed",
+      "issues": [],
+      "observation": "The tightly spaced left-column paragraphs remain distinct. The chart legend and full caption are readable."
+    },
+    {
+      "page": 15,
+      "status": "passed",
+      "issues": [],
+      "observation": "The shaded callout contains both text blocks, and the chart’s vertical year labels and caption are fully visible."
+    },
+    {
+      "page": 16,
+      "status": "passed",
+      "issues": [],
+      "observation": "All four risk descriptions fit within their rows, including the shaded upside row."
+    },
+    {
+      "page": 17,
+      "status": "passed",
+      "issues": [],
+      "observation": "Both policy columns are readable, with all six entries clear of the horizontal separators and center divider."
+    },
+    {
+      "page": 18,
+      "status": "passed",
+      "issues": [],
+      "observation": "The DOI, data cutoff, and complete citation are visible, including the citation’s wrapped final word."
+    }
+  ],
+  "selected_views": [
+    {
+      "page": 14,
+      "label": "增长顺风转逆风；正文和说明分离，无提示框遮住正文",
+      "image": "pr1073-case145-page014.png",
+      "sha256": "3051b88a1eb8b22479286abc9e5caa0a578f466b28f11e473d92adb11e11e2f6"
+    }
+  ],
+  "renderer": "LibreOfficeDev 26.8.0.0.alpha0 on the same local font environment",
+  "independent_review_model": "gpt-6.2-sol"
+}
