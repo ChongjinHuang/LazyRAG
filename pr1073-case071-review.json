@@ -1,7 +1,7 @@
 {
   "case": 71,
   "source_commit": "8dc0511b13f395f1e371bdcd4a08af3ec178f70e",
-  "pptx_sha256": "9b5d2ee67100d99f6936f62c319a5ddd7388cac7137c7efc9736d5815e786d9d",
+  "pptx_sha256": "a86eabf606a432b80d40ac82459f69036129776554f7e405a690af1e2d2a6a4c",
   "geometry_aid_issues": 25,
   "geometry_warnings": [
     {
@@ -270,121 +270,115 @@
       ]
     }
   ],
-  "independent_pixel_status": "needs_revision",
+  "independent_pixel_status": "passed",
   "pages": [
     {
       "page": 1,
       "status": "passed",
       "issues": [],
-      "observation": "The two-line title, author list, contribution note, and venue line are fully visible."
+      "observation": "Both title lines, the author list, the contribution note, and the conference line are fully visible and separated."
     },
     {
       "page": 2,
       "status": "passed",
       "issues": [],
-      "observation": "All four agenda items are readable and clear of the bullets and title rule."
+      "observation": "All four agenda items are fully visible, with clear spacing between bullets and text."
     },
     {
       "page": 3,
       "status": "passed",
       "issues": [],
-      "observation": "The bullets, maze labels, and feedback loop are readable. Connector lines stay clear of the text."
+      "observation": "The paragraphs, maze annotations, and feedback loop labels are readable. The connector lines stay clear of the text."
     },
     {
       "page": 4,
       "status": "passed",
       "issues": [],
-      "observation": "The bullets and trajectory diagram are readable, including the goal label and failure callout."
+      "observation": "The bullet text, trajectory labels, and failure callout are fully visible and clear of the diagram lines."
     },
     {
       "page": 5,
       "status": "passed",
       "issues": [],
-      "observation": "The headline counts, diagram labels, and bottom takeaway are fully visible."
+      "observation": "The headline counts, category labels, and both evaluation panels are readable. The arrows stay clear of the text."
     },
     {
       "page": 6,
       "status": "passed",
       "issues": [],
-      "observation": "The table headers, task descriptions, and progress samples are readable within their columns."
+      "observation": "The wrapped table entries and both trajectory samples stay within their rows and columns."
     },
     {
       "page": 7,
       "status": "passed",
       "issues": [],
-      "observation": "Both table rows are readable. The wrapped profit calculation heading fits above its example."
+      "observation": "The wrapped task descriptions and sample headings are readable, with clear space above the row dividers."
     },
     {
       "page": 8,
       "status": "passed",
       "issues": [],
-      "observation": "The loop labels and descriptions fit inside their boxes, and the return connector clears the text."
+      "observation": "The flowchart text fits inside its boxes, the arrows stay clear of the labels, and both explanatory lines below the diagram are visible."
     },
     {
       "page": 9,
       "status": "passed",
       "issues": [],
-      "observation": "Both equations, including their subscripts and limits, are legible. The example sequence fits within its boxes."
+      "observation": "The equation subscripts and limits are distinct from the text below. The four example labels and progress annotation are fully visible."
     },
     {
       "page": 10,
       "status": "passed",
       "issues": [],
-      "observation": "All eight scatterplots are visible, with readable titles, legends, tick labels, and shared axis descriptions."
+      "observation": "All eight plot panels are visible. Their titles, displayed ticks, inset legends, and explanatory text below the figure are readable."
     },
     {
       "page": 11,
       "status": "passed",
       "issues": [],
-      "observation": "The model labels, bar-end values, axis ticks, legend, and takeaway are fully visible."
+      "observation": "The horizontal axis ticks from 0 to 80, bar-end values, model labels, and legend are fully visible."
     },
     {
       "page": 12,
       "status": "passed",
       "issues": [],
-      "observation": "The chart labels and table entries are readable, with clear separation between the two columns."
+      "observation": "The 0–30 chart ticks and bar values are readable, and the table headers and numbers stay within their columns."
     },
     {
       "page": 13,
       "status": "passed",
       "issues": [],
-      "observation": "Both charts and their numeric labels are readable, and the notes below the right chart fit without overlap."
+      "observation": "Both charts have readable ticks and value labels. The right-hand legend and the notes below the chart are fully visible."
     },
     {
       "page": 14,
-      "status": "needs_revision",
-      "issues": [
-        {
-          "problem": "Plotted lines and markers obscure the inner radial tick labels.",
-          "location": "Horizontal scale immediately to the right of the center in each radar chart.",
-          "evidence": "At the supplied resolution, the inner ticks disappear into overlapping colored traces and markers, particularly around 10 in the proprietary panel and 4 in the open-weight panel. Outer labels such as 50 and 20 remain readable."
-        }
-      ],
-      "observation": "The grounding bar chart, radar legends, and explanatory text are readable. The obstruction affects the inner radial scales."
+      "status": "passed",
+      "issues": [],
+      "observation": "The grounding chart ticks and values, both radar legends, radial ticks, and captions are readable at the supplied resolution."
     },
     {
       "page": 15,
       "status": "passed",
       "issues": [],
-      "observation": "All four plot panels, their axis labels, the shared legend, the side commentary, and the difficulty table are visible."
+      "observation": "The y-axis ticks remain readable in the narrow gaps between panels. All step ticks, the shared legend, and the difficulty table are visible."
     },
     {
       "page": 16,
       "status": "passed",
       "issues": [],
-      "observation": "Both diagram rows have readable labels and clear connectors. The closing paragraph sits below the boxes."
+      "observation": "Both rows of boxes contain their labels, and the connecting arrows stay clear of the text. The case-study paragraph is fully visible."
     },
     {
       "page": 17,
       "status": "passed",
       "issues": [],
-      "observation": "All three labels and their accompanying paragraphs are readable, with clear spacing at each divider."
+      "observation": "All three labels and their wrapped paragraphs are readable and clear of the row dividers."
     },
     {
       "page": 18,
       "status": "passed",
       "issues": [],
-      "observation": "Both concluding paragraphs are fully visible, and the accent rule sits clear of the text."
+      "observation": "Both conclusion paragraphs and the blue emphasized text are fully visible, with clear spacing around the accent rule."
     }
   ],
   "selected_views": [
@@ -396,11 +390,60 @@
     },
     {
       "page": 14,
-      "label": "保留失败证据：雷达图内侧刻度与曲线遮挡，needs_revision",
+      "label": "雷达图刻度局部修复后：原数值/位置，数字置顶并加窄白描边",
       "image": "pr1073-case071-page014.png",
-      "sha256": "66c2abf3611c36a59231f9724a2fd7c3a306766954bdd25701800051b4b17aa1"
+      "sha256": "313c95eb4b2e039ec75fe976dc23e4495081b567bcc7f438b5e679de461f5c3b"
     }
   ],
   "renderer": "LibreOfficeDev 26.8.0.0.alpha0 on the same local font environment",
-  "independent_review_model": "gpt-6.2-sol"
+  "independent_review_model": "gpt-6.2-sol",
+  "local_correction": {
+    "source_pptx_sha256": "9b5d2ee67100d99f6936f62c319a5ddd7388cac7137c7efc9736d5815e786d9d",
+    "final_pptx_sha256": "a86eabf606a432b80d40ac82459f69036129776554f7e405a690af1e2d2a6a4c",
+    "source_figure_sha256": "2a299517e9e510f2c68c287c9aea7e05bd254f97f40ccd90efd8a3a9fef3c5e9",
+    "final_figure_sha256": "fb71652163f1bf73f4b6b8c75d0de807137a32285ebee319edc64985cb0f0cff",
+    "changed_package_parts": [
+      "ppt/media/image-14-1.png"
+    ],
+    "changed_pages": [
+      14
+    ],
+    "method": "Exact source vector tick glyphs, unchanged positions/values, drawn above traces with a white halo.",
+    "preserved": [
+      "all chart data and curves",
+      "all text and notes",
+      "fonts and geometry",
+      "all other package entries",
+      "all pixels outside the two numeric-label bands"
+    ],
+    "source_pdf_crop": [
+      305.0,
+      76.0,
+      504.0,
+      172.0
+    ],
+    "chart_label_pixel_bands": [
+      [
+        280,
+        325,
+        462,
+        354
+      ],
+      [
+        858,
+        325,
+        1040,
+        354
+      ]
+    ],
+    "changed_pixel_bbox": [
+      288,
+      333,
+      1019,
+      351
+    ],
+    "independent_image_workflow_changed": false,
+    "multi_agent_workflow_changed": false
+  },
+  "independent_review_seconds": 42.151
 }

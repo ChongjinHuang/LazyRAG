@@ -1,5 +1,3 @@
-# PR #1073: three-case final PPTX visual evidence
+# PR #1073: final PPTX visual evidence
 
-Source commit: 8dc0511b13f395f1e371bdcd4a08af3ec178f70e
-
-These are same-question reruns of PresentBench #212, #71 and #145 from their original public inputs. The files are the actual published editable PPTX, their final PDF/PNG renders, and independent per-page visual observations. No images were polished after review. These files do not establish a replay of the unavailable historical PPTX or a full PresentBench scoring gain.
+Three original-input full-task reruns used workflow commit 8dc0511b13f395f1e371bdcd4a08af3ec178f70e. The #71 deck was subsequently corrected locally on page 14 using exact original PDF vector tick glyphs. Only ppt/media/image-14-1.png changed; all other package entries and all other rendered pages are unchanged. Independent pixel review passed 18/18 pages after correction. The 25 geometry warnings remain recorded. The previous #71 failing artifact remains immutable at commit 9ac04c8dca6b976d418531fcd04b9adf29e3c31f. This does not establish a replay of unavailable historical PPTX files, a full scoring gain, or an automatic image-repair capability.

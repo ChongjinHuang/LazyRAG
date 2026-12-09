@@ -3,7 +3,7 @@
   "format": "native_pptx",
   "model": "gpt-6.2-sol/high",
   "original_input_revision": "3c6e01f563165d3a364a459f9777cd7286f42cd8",
-  "scope": "Same-question reruns using original public inputs; final published PPTX renders. Historical original PPTX files unavailable.",
+  "scope": "Same-question reruns using original public inputs; final published PPTX renders. Historical original PPTX files unavailable. Update: #71 received a local source-vector tick-label correction after the recorded full-task rerun; all other PPTX parts and 17 rendered pages are unchanged.",
   "cases": [
     {
       "ordinal": 212,
@@ -31,7 +31,7 @@
       "ordinal": 71,
       "case_id": "academia/NeurIPS_2024/AgentBoard_An_Analytical_Evaluation_Board_of_Multi-turn_LLM_Agents",
       "slides": 18,
-      "pptx_sha256": "9b5d2ee67100d99f6936f62c319a5ddd7388cac7137c7efc9736d5815e786d9d",
+      "pptx_sha256": "a86eabf606a432b80d40ac82459f69036129776554f7e405a690af1e2d2a6a4c",
       "selected_views": [
         {
           "page": 15,
@@ -41,13 +41,121 @@
         },
         {
           "page": 14,
-          "label": "保留失败证据：雷达图内侧刻度与曲线遮挡，needs_revision",
+          "label": "雷达图刻度局部修复后：原数值/位置，数字置顶并加窄白描边",
           "image": "pr1073-case071-page014.png",
-          "sha256": "66c2abf3611c36a59231f9724a2fd7c3a306766954bdd25701800051b4b17aa1"
+          "sha256": "313c95eb4b2e039ec75fe976dc23e4495081b567bcc7f438b5e679de461f5c3b"
         }
       ],
       "geometry_aid_issues": 25,
-      "independent_pixel_status": "needs_revision"
+      "independent_pixel_status": "passed",
+      "local_correction": {
+        "source_pptx_sha256": "9b5d2ee67100d99f6936f62c319a5ddd7388cac7137c7efc9736d5815e786d9d",
+        "final_pptx_sha256": "a86eabf606a432b80d40ac82459f69036129776554f7e405a690af1e2d2a6a4c",
+        "source_figure_sha256": "2a299517e9e510f2c68c287c9aea7e05bd254f97f40ccd90efd8a3a9fef3c5e9",
+        "final_figure_sha256": "fb71652163f1bf73f4b6b8c75d0de807137a32285ebee319edc64985cb0f0cff",
+        "changed_package_parts": [
+          "ppt/media/image-14-1.png"
+        ],
+        "changed_pages": [
+          14
+        ],
+        "method": "Exact source vector tick glyphs, unchanged positions/values, drawn above traces with a white halo.",
+        "preserved": [
+          "all chart data and curves",
+          "all text and notes",
+          "fonts and geometry",
+          "all other package entries",
+          "all pixels outside the two numeric-label bands"
+        ],
+        "source_pdf_crop": [
+          305.0,
+          76.0,
+          504.0,
+          172.0
+        ],
+        "chart_label_pixel_bands": [
+          [
+            280,
+            325,
+            462,
+            354
+          ],
+          [
+            858,
+            325,
+            1040,
+            354
+          ]
+        ],
+        "changed_pixel_bbox": [
+          288,
+          333,
+          1019,
+          351
+        ],
+        "independent_image_workflow_changed": false,
+        "multi_agent_workflow_changed": false,
+        "independent_pixel_status": "passed",
+        "pages_reviewed": 18,
+        "geometry_aid_issues_retained": 25,
+        "unchanged_rendered_pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          15,
+          16,
+          17,
+          18
+        ],
+        "render_attempts": [
+          {
+            "time": 1796797540.678272,
+            "pptx_sha256": "6237cd215ba65a9ed802f14734a1f3595d3d8cbf6d79e0570f62b6c5e4f50e94",
+            "render_seconds": 5.457112,
+            "pages": 18
+          },
+          {
+            "time": 1796797596.1748962,
+            "pptx_sha256": "a86eabf606a432b80d40ac82459f69036129776554f7e405a690af1e2d2a6a4c",
+            "render_seconds": 4.7052,
+            "pages": 18
+          }
+        ],
+        "total_render_seconds": 10.162312,
+        "independent_review_seconds": 42.151,
+        "independent_review_usage": [
+          {
+            "input_tokens": 50043,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 1632,
+            "reasoning_output_tokens": 691
+          }
+        ],
+        "provider_bill": null,
+        "attempts": [
+          {
+            "candidate_sha256": "6237cd215ba65a9ed802f14734a1f3595d3d8cbf6d79e0570f62b6c5e4f50e94",
+            "status": "rejected",
+            "reason": "Source-crop origin misaligned; found during preview, not adopted."
+          },
+          {
+            "candidate_sha256": "a86eabf606a432b80d40ac82459f69036129776554f7e405a690af1e2d2a6a4c",
+            "status": "pixel_review_passed"
+          }
+        ],
+        "scope": "Local correction to the prior full-task result, not another full-task rerun or a new general image-repair feature."
+      }
     },
     {
       "ordinal": 145,
@@ -68,19 +176,29 @@
   ],
   "files": [
     {
+      "name": "costs.json",
+      "sha256": "df8c72f60bae48027d160ae28925616a38c219bb2c793c814219d45310b422a8",
+      "bytes": 5489
+    },
+    {
       "name": "pr1073-case071-all-pages.jpg",
-      "sha256": "7d7c3b4c694f63885ed52c008e68a1bdadbd245473ac69cb09455b60703eb6e4",
-      "bytes": 955465
+      "sha256": "6538a444658d1c32be5a57317358d4e712497c43046213b152182f46de697c3c",
+      "bytes": 955785
     },
     {
       "name": "pr1073-case071-final.pptx",
-      "sha256": "9b5d2ee67100d99f6936f62c319a5ddd7388cac7137c7efc9736d5815e786d9d",
-      "bytes": 760226
+      "sha256": "a86eabf606a432b80d40ac82459f69036129776554f7e405a690af1e2d2a6a4c",
+      "bytes": 761887
+    },
+    {
+      "name": "pr1073-case071-local-repair.json",
+      "sha256": "d1ba545392ec6b75f3b9a378f89af1e3ef791649195b125759e987b3dbfbaca2",
+      "bytes": 2644
     },
     {
       "name": "pr1073-case071-page014.png",
-      "sha256": "66c2abf3611c36a59231f9724a2fd7c3a306766954bdd25701800051b4b17aa1",
-      "bytes": 461773
+      "sha256": "313c95eb4b2e039ec75fe976dc23e4495081b567bcc7f438b5e679de461f5c3b",
+      "bytes": 463233
     },
     {
       "name": "pr1073-case071-page015.png",
@@ -89,13 +207,13 @@
     },
     {
       "name": "pr1073-case071-render.pdf",
-      "sha256": "d6c1d336f701b6913b20d44128cde5322b4d00ebcb6db3880c74e18df6627ac2",
-      "bytes": 895569
+      "sha256": "9c38348637d580a3e26fb9cea50dafba0b61c5aef3a9d8f1527097436ad4cec6",
+      "bytes": 896809
     },
     {
       "name": "pr1073-case071-review.json",
-      "sha256": "0b218500e6384ac1bbd6fde292e0028d6e2f45d57067b395a6cee5056181f848",
-      "bytes": 13447
+      "sha256": "64ab2ed9c4b5cf799d36433c4237a49eb26dd92524d7dab7d13b57d3522d938a",
+      "bytes": 14593
     },
     {
       "name": "pr1073-case145-all-pages.jpg",
@@ -153,9 +271,9 @@
       "bytes": 3402
     },
     {
-      "name": "costs.json",
-      "sha256": "0321158ef1b727c5f4bd2360a1a1584fbb3b1e03a4208eeec1b77a0840083249",
-      "bytes": 2392
+      "name": "pr1073-code-scope-review.json",
+      "sha256": "5a10a9871171bc4880cf3602eb53646a49260889c281381de6d9e3cee6fab996",
+      "bytes": 2729
     }
   ]
 }
