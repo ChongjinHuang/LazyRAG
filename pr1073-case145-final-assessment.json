@@ -1,0 +1,190 @@
+{
+  "case": 145,
+  "slides": 18,
+  "source_workflow_commit": "8dc0511b13f395f1e371bdcd4a08af3ec178f70e",
+  "final_pptx_sha256": "f931b05e2747901e6f5cd56306e2b44086322081f4f669a612dfadd880818c7b",
+  "total_score": 87.43446096387272,
+  "layout": {
+    "score": 12.941176470588236,
+    "max_score": 20.0,
+    "yes_count": 11,
+    "valid_count": 17
+  },
+  "full_score": {
+    "total": {
+      "weighted_arithmetic_mean_percent": 87.43446096387272,
+      "yes_count": 67,
+      "valid_count": 77,
+      "leave_one_out_analysis": {
+        "material_independent_1": {
+          "weighted_arithmetic_mean_percent": 86.21615312791783
+        },
+        "material_independent_2": {
+          "weighted_arithmetic_mean_percent": 93.11660561660563
+        },
+        "material_dependent_1": {
+          "weighted_arithmetic_mean_percent": 84.2930762048409
+        },
+        "material_dependent_2": {
+          "weighted_arithmetic_mean_percent": 87.86450477626948
+        },
+        "material_dependent_3": {
+          "weighted_arithmetic_mean_percent": 85.6819650937298
+        }
+      }
+    },
+    "material_independent_total": {
+      "weighted_arithmetic_mean_percent": 78.50678733031674,
+      "yes_count": 23,
+      "valid_count": 30,
+      "weight_percent": 40.0
+    },
+    "material_dependent_total": {
+      "weighted_arithmetic_mean_percent": 93.38624338624338,
+      "yes_count": 44,
+      "valid_count": 47,
+      "weight_percent": 60.0
+    },
+    "material_independent_class_info": {
+      "1": {
+        "score": 18.46153846153846,
+        "max_score": 20.0,
+        "yes_count": 12,
+        "valid_count": 13
+      },
+      "2": {
+        "score": 12.941176470588236,
+        "max_score": 20.0,
+        "yes_count": 11,
+        "valid_count": 17
+      }
+    },
+    "material_dependent_class_info": {
+      "1": {
+        "score": 20.0,
+        "max_score": 20.0,
+        "yes_count": 15,
+        "valid_count": 15
+      },
+      "2": {
+        "score": 17.142857142857142,
+        "max_score": 20.0,
+        "yes_count": 12,
+        "valid_count": 14
+      },
+      "3": {
+        "score": 18.88888888888889,
+        "max_score": 20.0,
+        "yes_count": 17,
+        "valid_count": 18
+      }
+    },
+    "material_independent_weights": {
+      "1": 20.0,
+      "2": 20.0
+    },
+    "material_dependent_weights": {
+      "1": 20.0,
+      "2": 20.0,
+      "3": 20.0
+    },
+    "overall_max_total": 100.0
+  },
+  "failed_layout_items": {
+    "2.1": {
+      "answer": "no",
+      "explanation": "The slide layouts are cohesive, but the charts on pages 4, 14 and 15 introduce visibly different typography and axis styling. Pages 4 and 14 also introduce red and orange into the otherwise teal-and-gray chart palette.",
+      "pages": [
+        2,
+        4,
+        5,
+        7,
+        8,
+        14,
+        15
+      ]
+    },
+    "2.2": {
+      "answer": "no",
+      "explanation": "Pages 14 and 15 pair charts with dense columns of sentence-length entries. Page 17 presents six prose entries across two text columns.",
+      "pages": [
+        14,
+        15,
+        17
+      ]
+    },
+    "2.10": {
+      "answer": "no",
+      "explanation": "Pages 14 and 15 crowd several multi-line entries beside the charts and place the captions close to the footer, making these pages slower to scan.",
+      "pages": [
+        14,
+        15
+      ]
+    },
+    "2.12": {
+      "answer": "no",
+      "explanation": "The bottom-left references are small for reading from a distance. The tightly spaced vertical date labels on the inflation chart also require close viewing.",
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    "2.13": {
+      "answer": "no",
+      "explanation": "The reproduced panels use sans-serif labels and different axis, legend and color conventions from the deck’s serif charts.",
+      "pages": [
+        2,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    "2.15": {
+      "answer": "no",
+      "explanation": "Page 4’s caption omits that the plotted inflation series are medians. Page 14 gives a percentage scale and period labels but does not explain how investment growth is summarized across each period.",
+      "pages": [
+        4,
+        14
+      ]
+    }
+  },
+  "judge_cost": {
+    "wall_seconds": 270.459,
+    "turn_usage": [
+      {
+        "input_tokens": 1489336,
+        "cached_input_tokens": 1372544,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 11483,
+        "reasoning_output_tokens": 2938
+      }
+    ],
+    "provider_money": null
+  },
+  "pre_PR_comparator": null,
+  "scope": "Final score only; no pre-PR full-task score comparator available."
+}

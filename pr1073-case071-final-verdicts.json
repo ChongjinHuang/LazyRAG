@@ -1,0 +1,890 @@
+{
+  "material_independent": {
+    "1": {
+      "1.2": {
+        "answer": "yes",
+        "explanation": "The deck stays focused on evaluating multi-turn agents and using progress scores and trajectories to explain their performance.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "1.3": {
+        "answer": "yes",
+        "explanation": "The deck moves from the evaluation problem to benchmark design and scoring, then to results, diagnostics, limitations, and conclusion.",
+        "pages": [
+          2,
+          3,
+          4,
+          5,
+          8,
+          9,
+          10,
+          11,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "1.4": {
+        "answer": "yes",
+        "explanation": "The titles fit their slides, and the task examples, comparisons, and case study all support the evaluation narrative.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "1.5": {
+        "answer": "yes",
+        "explanation": "The opening slides identify the paper and preview the talk. Every subsequent slide presents an explanation, evidence, or synthesis.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "1.6": {
+        "answer": "yes",
+        "explanation": "Each title identifies the slide's subject or summarizes the finding developed below it.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "1.7": {
+        "answer": "no",
+        "explanation": "Slide 11 repeats its headline verbatim below a chart that already demonstrates the result.",
+        "pages": [
+          11
+        ]
+      },
+      "1.8": {
+        "answer": "yes",
+        "explanation": "The academic tone, structured explanation of the method, and sourced model comparisons suit a research presentation.",
+        "pages": [
+          1,
+          2,
+          3,
+          8,
+          9,
+          10,
+          11,
+          13,
+          16,
+          17,
+          18
+        ]
+      },
+      "1.9": {
+        "answer": "yes",
+        "explanation": "The visible content consists of presentation material, including source notes and examples that explain agent behavior.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "1.10": {
+        "answer": "yes",
+        "explanation": "The deck contains technical discussion and neutral benchmark examples. The fictional escape case describes a scored task failure.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "1.11": {
+        "answer": "yes",
+        "explanation": "The prose and technical names have no spelling errors apart from capitalization differences, which are assessed separately.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "1.12": {
+        "answer": "yes",
+        "explanation": "The sentences are grammatically formed. Short phrases serve as headings, labels, and diagram steps.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "1.13": {
+        "answer": "yes",
+        "explanation": "Headings, prose, chart labels, and source notes consistently use English.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "1.1": {
+        "answer": "yes",
+        "explanation": "[judged by code] The number of slides is 18, which is within the required range of 16-20.",
+        "pages": []
+      }
+    },
+    "2": {
+      "2.1": {
+        "answer": "yes",
+        "explanation": "A consistent serif hierarchy, white background, blue accents, and thin rules unify the slide layouts.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "2.2": {
+        "answer": "yes",
+        "explanation": "Diagrams, tables, and plots carry the method and results, with accompanying text that explains what to look for. The agenda and closing slides use short, structured text.",
+        "pages": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "2.3": {
+        "answer": "yes",
+        "explanation": "Decorative accents are limited to elements such as rules, muted fills, and small markers.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "2.4": {
+        "answer": "yes",
+        "explanation": "The maze, process diagrams, plots, and tables illustrate the specific concepts and results discussed alongside them.",
+        "pages": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      "2.5": {
+        "answer": "yes",
+        "explanation": "Every slide uses its layout for a clear purpose. The more open title, agenda, and conclusion layouts fit their brief content.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "2.6": {
+        "answer": "yes",
+        "explanation": "No text is obscured by another element. Labels remain visible on shaded panels and within figures.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "2.7": {
+        "answer": "no",
+        "explanation": "Several scatterplot legend boxes sit over upper-range observations and partially obscure their markers.",
+        "pages": [
+          10
+        ]
+      },
+      "2.8": {
+        "answer": "no",
+        "explanation": "The radar plots' crowded legends and faint, superimposed traces make individual model series difficult to distinguish.",
+        "pages": [
+          14
+        ]
+      },
+      "2.9": {
+        "answer": "yes",
+        "explanation": "The deck uses diagrams for interactions and trajectories, tables for exact comparisons, and plots for empirical patterns.",
+        "pages": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      "2.10": {
+        "answer": "no",
+        "explanation": "The paired radar charts crowd several overlapping series and their legends alongside the grounding comparison, making the slide hard to scan.",
+        "pages": [
+          14
+        ]
+      },
+      "2.11": {
+        "answer": "yes",
+        "explanation": "The largest bulleted list has four entries, and every other slide stays within six.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "2.12": {
+        "answer": "no",
+        "explanation": "The scatterplot ticks, radar scale numbers and model keys, and tightly spaced line-chart tick labels are small for distance viewing.",
+        "pages": [
+          10,
+          14,
+          15
+        ]
+      },
+      "2.13": {
+        "answer": "no",
+        "explanation": "The reproduced figures use sans-serif labels and their original multicolor keys, while the redrawn graphics use serif labels and the deck's blue and teal styling.",
+        "pages": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "2.14": {
+        "answer": "yes",
+        "explanation": "Bar lengths and heights agree with their printed values, and the scatter, radar, and line positions use consistent scales within each panel.",
+        "pages": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "2.15": {
+        "answer": "no",
+        "explanation": "The human-validation plots define both axes and the two statistics, but the red shading and black line are left unexplained.",
+        "pages": [
+          10
+        ]
+      },
+      "2.16": {
+        "answer": "yes",
+        "explanation": "The text, symbols, and equation characters render without garbling or missing glyphs.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "2.17": {
+        "answer": "no",
+        "explanation": "The validation panels use inconsistent task capitalization, including “Alfworld” and “Pddl.” The results footer also separates the paired section signs as “§ §.”",
+        "pages": [
+          6,
+          7,
+          10,
+          11,
+          15
+        ]
+      }
+    }
+  },
+  "material_dependent": {
+    "1": {
+      "1.1": {
+        "answer": "yes",
+        "explanation": "The opening slide includes the paper title, author list, and NeurIPS 2024 conference track.",
+        "pages": [
+          1
+        ]
+      },
+      "1.2": {
+        "answer": "yes",
+        "explanation": "Slide 2 contains a four-part agenda.",
+        "pages": [
+          2
+        ]
+      },
+      "1.3": {
+        "answer": "yes",
+        "explanation": "A dedicated background slide introduces LLM agents and partial observability through a maze example.",
+        "pages": [
+          3
+        ]
+      },
+      "1.4": {
+        "answer": "yes",
+        "explanation": "The motivation slide shows why a binary result conceals meaningful progress and explains the need for a common evaluation protocol.",
+        "pages": [
+          4
+        ]
+      },
+      "1.5": {
+        "answer": "yes",
+        "explanation": "The overview connects diverse tasks to shared metrics and interactive analysis.",
+        "pages": [
+          5
+        ]
+      },
+      "1.6": {
+        "answer": "yes",
+        "explanation": "The two task slides cover Web, Embodied AI, Tool, and Game, with an evaluation focus and a trajectory sample for each category.",
+        "pages": [
+          6,
+          7
+        ]
+      },
+      "1.7": {
+        "answer": "yes",
+        "explanation": "The reflex-loop slide shows instruction, goal, observation, and memory feeding the policy that generates the next action.",
+        "pages": [
+          8
+        ]
+      },
+      "1.8": {
+        "answer": "yes",
+        "explanation": "The metrics slide defines both rates and gives the direct and subgoal progress formulas.",
+        "pages": [
+          9
+        ]
+      },
+      "1.9": {
+        "answer": "yes",
+        "explanation": "The results slides compare overall performance across models and show how progress and success diverge on particular tasks.",
+        "pages": [
+          11,
+          12,
+          13
+        ]
+      },
+      "1.10": {
+        "answer": "yes",
+        "explanation": "The ability analysis covers grounding and self-reflection, includes planning in the sub-skill panels, and examines performance over extended interactions.",
+        "pages": [
+          14,
+          15
+        ]
+      },
+      "1.11": {
+        "answer": "no",
+        "explanation": "There is no slide titled “Key Takeaways.” Slide 16 gives two diagnostic takeaways and a case study, with the broader model findings left on the results slides.",
+        "pages": [
+          13,
+          14,
+          15,
+          16,
+          18
+        ]
+      },
+      "1.12": {
+        "answer": "yes",
+        "explanation": "The limitations slide discusses manual annotation, simulation and text-only scope, and challenges for real-world evaluation.",
+        "pages": [
+          17
+        ]
+      },
+      "1.13": {
+        "answer": "yes",
+        "explanation": "The final slide concisely summarizes the shared protocol, the two outcomes, and the diagnostic views.",
+        "pages": [
+          18
+        ]
+      }
+    },
+    "2": {
+      "2.1": {
+        "answer": "yes",
+        "explanation": "Local textual observations and actions that change or reveal the environment match the paper's account of partial observability.",
+        "pages": [
+          3
+        ]
+      },
+      "2.2": {
+        "answer": "yes",
+        "explanation": "The slide captures the paper's motivation that final success obscures intermediate advances on difficult multi-round tasks.",
+        "pages": [
+          4
+        ]
+      },
+      "2.3": {
+        "answer": "yes",
+        "explanation": "All nine task families are assigned to the four categories used in the paper.",
+        "pages": [
+          5,
+          6,
+          7
+        ]
+      },
+      "2.4": {
+        "answer": "yes",
+        "explanation": "The diagram follows the paper's reflex loop and shows recent actions and observations retained in a context-limited sliding window.",
+        "pages": [
+          8
+        ]
+      },
+      "2.5": {
+        "answer": "yes",
+        "explanation": "Success measures completion within the budget, while progress records the best match achieved through a given step, as in Section 2.2.",
+        "pages": [
+          9
+        ]
+      },
+      "2.6": {
+        "answer": "yes",
+        "explanation": "The proprietary and open-weight comparisons match Table 3, and the coding discussion reflects the paper's findings about tool calls and planning in games.",
+        "pages": [
+          11,
+          12,
+          13
+        ]
+      },
+      "2.7": {
+        "answer": "yes",
+        "explanation": "Grounding is defined as valid-action accuracy, reflection as use of feedback, and extended interaction is interpreted using the paper's task-specific progress curves.",
+        "pages": [
+          14,
+          15
+        ]
+      },
+      "2.8": {
+        "answer": "yes",
+        "explanation": "The definitions and model comparisons show how runs can reach different levels of progress while recording similarly low completion rates.",
+        "pages": [
+          4,
+          9,
+          11,
+          12
+        ]
+      },
+      "2.9": {
+        "answer": "yes",
+        "explanation": "The benchmark claims, reported results, and failure case trace to the paper. The conceptual trajectory comparison is labeled as illustrative.",
+        "pages": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "2.10": {
+        "answer": "yes",
+        "explanation": "Reproduced panels identify Figures 3, 4, and 5. Redrawn comparisons cite their source tables and sections, with metrics, series, and table headings identified.",
+        "pages": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      }
+    },
+    "3": {
+      "3.1": {
+        "answer": "yes",
+        "explanation": "The title, nine authors in order, four equal-contribution marks, and conference track match source page 1.",
+        "pages": [
+          1
+        ]
+      },
+      "3.2": {
+        "answer": "yes",
+        "explanation": "The agenda previews the paper's motivation, evaluation method, model comparisons, analysis, and limitations.",
+        "pages": [
+          2
+        ]
+      },
+      "3.3": {
+        "answer": "yes",
+        "explanation": "The text matches Section 2.1, and the labeled schematic adapts Figure 1's maze goal, forward action, blocked-path feedback, and retry.",
+        "pages": [
+          3
+        ]
+      },
+      "3.4": {
+        "answer": "yes",
+        "explanation": "Sections 1 and 2.2 support the pass/fail argument and the need to track intermediate progress. The example trajectories are identified as conceptual.",
+        "pages": [
+          4
+        ]
+      },
+      "3.5": {
+        "answer": "yes",
+        "explanation": "The paper reports nine task families, 1,013 environments, and four categories. Figures 1 and 4 support the panel features and the four-task, 30-step analysis.",
+        "pages": [
+          5
+        ]
+      },
+      "3.6": {
+        "answer": "yes",
+        "explanation": "Section 3.1 supports the task descriptions and BabyAI's 20 × 20 grid. Table 2 gives the stated WebArena and AlfWorld steps and progress changes.",
+        "pages": [
+          6
+        ]
+      },
+      "3.7": {
+        "answer": "yes",
+        "explanation": "The tool and game descriptions match Section 3.1. Table 2 gives the Tool-Operation change from 0.47 to 0.49 and the Jericho change from 0.43 to 0.57.",
+        "pages": [
+          7
+        ]
+      },
+      "3.8": {
+        "answer": "yes",
+        "explanation": "Section 2.1 and Figure 2 support the reflex loop, sliding memory, three feedback cases, and the ScienceWorld mug example.",
+        "pages": [
+          8
+        ]
+      },
+      "3.9": {
+        "answer": "yes",
+        "explanation": "The two formulas are equivalent to Equation 2. Section 2.2 gives the four egg subgoals, and Table 2 confirms the displayed 0.00 to 0.25 change.",
+        "pages": [
+          9
+        ]
+      },
+      "3.10": {
+        "answer": "yes",
+        "explanation": "The eight scatter panels retain Figure 3's plotted observations and statistics. The sample size, three models, four raters, rating scale, and averaging match Section 3.2.",
+        "pages": [
+          10
+        ]
+      },
+      "3.11": {
+        "answer": "yes",
+        "explanation": "All five displayed pairs match Table 3, including GPT-4's 70.0% progress and 47.9% success. The setup matches Sections 2.1 and 4.1.",
+        "pages": [
+          11
+        ]
+      },
+      "3.12": {
+        "answer": "yes",
+        "explanation": "The chart and table values match Table 3. The 5.7- and 1.8-point differences are correct, and Section 4.2 identifies the missed finish action.",
+        "pages": [
+          12
+        ]
+      },
+      "3.13": {
+        "answer": "yes",
+        "explanation": "The model averages and task-level values match Table 3, and the tuning gains of 9.5 and 10.2 percentage points are correct. Section 4.2 supports the training descriptions.",
+        "pages": [
+          13
+        ]
+      },
+      "3.14": {
+        "answer": "yes",
+        "explanation": "The grounding and progress values match Tables 4 and 3. Both radar panels preserve Figure 5's series, plotted points, labels, and distinct scales.",
+        "pages": [
+          14
+        ]
+      },
+      "3.15": {
+        "answer": "yes",
+        "explanation": "The time-series panels preserve Figure 4's points and labels. Table 5 confirms the four GPT-4 difficulty averages, and Section 4.3 supports the plateau interpretation.",
+        "pages": [
+          15
+        ]
+      },
+      "3.16": {
+        "answer": "yes",
+        "explanation": "Section 5 traces the analysis from summary to task board to failed trajectory and describes the unlocked cell, undistracted guards, and limited gadget exploration.",
+        "pages": [
+          16
+        ]
+      },
+      "3.17": {
+        "answer": "yes",
+        "explanation": "Section 2.2 confirms the 5% edit rate and the allowance for different trajectories. The paper also discusses annotation limits, simulated text environments, and real-world evaluation challenges.",
+        "pages": [
+          17
+        ]
+      },
+      "3.18": {
+        "answer": "yes",
+        "explanation": "The closing synthesis reflects the unified metrics and analytical panel described in Section 7, with the two outcomes defined in Section 2.2.",
+        "pages": [
+          18
+        ]
+      }
+    }
+  }
+}

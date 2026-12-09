@@ -1,0 +1,947 @@
+{
+  "material_independent": {
+    "1": {
+      "1.2": {
+        "answer": "yes",
+        "explanation": "The deck sustains its central theme of stable global growth at a pace too low to support development and income catch-up.",
+        "pages": [
+          1,
+          2,
+          3,
+          5,
+          7,
+          14,
+          15,
+          16,
+          17
+        ]
+      },
+      "1.3": {
+        "answer": "yes",
+        "explanation": "The overview leads into global context and forecasts, then regional outlooks, development challenges, risks, policy and the report reference.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "1.4": {
+        "answer": "yes",
+        "explanation": "Each slide stays on its stated topic. The regional drivers, thematic figures and closing reference all serve the outlook briefing.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "1.5": {
+        "answer": "yes",
+        "explanation": "The cover provides report metadata and a theme, the closing slide supplies the report link and cutoff date, and each intervening slide conveys substantive content.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "1.6": {
+        "answer": "yes",
+        "explanation": "Titles identify the topic or takeaway. The regional labels give context to shorter headlines such as “A modest pickup.”",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "1.7": {
+        "answer": "no",
+        "explanation": "Page 7 immediately repeats the title’s catch-up conclusion, page 16 restates its headline in the subtitle, and page 17 repeats “Invest in people” in the entry text.",
+        "pages": [
+          7,
+          16,
+          17
+        ]
+      },
+      "1.8": {
+        "answer": "yes",
+        "explanation": "The tone is formal and neutral, and headline takeaways, plain-language explanations and direct value labels make the briefing suitable for a general audience.",
+        "pages": [
+          1,
+          2,
+          4,
+          5,
+          7,
+          8,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "1.9": {
+        "answer": "yes",
+        "explanation": "The rendered pages contain presentation content, captions and references throughout.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "1.10": {
+        "answer": "yes",
+        "explanation": "The deck treats poverty, geopolitical tension and armed conflict factually and uses neutral economic visuals.",
+        "pages": [
+          3,
+          6,
+          7,
+          9,
+          11,
+          13,
+          15,
+          16,
+          17
+        ]
+      },
+      "1.11": {
+        "answer": "yes",
+        "explanation": "The visible English words, names and geographic labels are correctly spelled.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "1.12": {
+        "answer": "yes",
+        "explanation": "The body sentences are grammatical. Short headings, chart labels and citation lines function as labels.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "1.13": {
+        "answer": "yes",
+        "explanation": "The slide text, chart labels and captions consistently use English, with standard acronyms and proper names.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "1.1": {
+        "answer": "yes",
+        "explanation": "[judged by code] The number of slides is 18, which is within the required range of 15-20.",
+        "pages": []
+      }
+    },
+    "2": {
+      "2.1": {
+        "answer": "no",
+        "explanation": "The slide layouts are cohesive, but the charts on pages 4, 14 and 15 introduce visibly different typography and axis styling. Pages 4 and 14 also introduce red and orange into the otherwise teal-and-gray chart palette.",
+        "pages": [
+          2,
+          4,
+          5,
+          7,
+          8,
+          14,
+          15
+        ]
+      },
+      "2.2": {
+        "answer": "no",
+        "explanation": "Pages 14 and 15 pair charts with dense columns of sentence-length entries. Page 17 presents six prose entries across two text columns.",
+        "pages": [
+          14,
+          15,
+          17
+        ]
+      },
+      "2.3": {
+        "answer": "yes",
+        "explanation": "Rules, accent bars and pale background panels are used sparingly and help group content.",
+        "pages": [
+          1,
+          3,
+          4,
+          6,
+          7,
+          8,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "2.4": {
+        "answer": "yes",
+        "explanation": "The charts and table support their page topics, while rules and background panels organize the material.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "2.5": {
+        "answer": "yes",
+        "explanation": "The analytical pages allocate space sensibly to charts and text. The sparse cover and closing page have clear identification and reference functions.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "2.6": {
+        "answer": "yes",
+        "explanation": "All text remains visible. Shaded panels sit behind readable text, and faint gridlines do not obscure chart values.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "2.7": {
+        "answer": "yes",
+        "explanation": "Foreground charts, tables and decorative elements do not block one another. Background fills and chart gridlines are intentional layers.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "2.8": {
+        "answer": "yes",
+        "explanation": "Bars, plotted lines and legends render clearly. The three reproduced source panels remain legible in the supplied renders.",
+        "pages": [
+          2,
+          4,
+          5,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "2.9": {
+        "answer": "yes",
+        "explanation": "Bars show growth comparisons, lines show historical trends, and the trade and oil table makes the yearly values easy to compare.",
+        "pages": [
+          2,
+          4,
+          5,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "2.10": {
+        "answer": "no",
+        "explanation": "Pages 14 and 15 crowd several multi-line entries beside the charts and place the captions close to the footer, making these pages slower to scan.",
+        "pages": [
+          14,
+          15
+        ]
+      },
+      "2.11": {
+        "answer": "yes",
+        "explanation": "No slide has more than six bullet points, even if the unbulleted list entries are counted. The policy slide has six entries.",
+        "pages": [
+          2,
+          4,
+          6,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ]
+      },
+      "2.12": {
+        "answer": "no",
+        "explanation": "The bottom-left references are small for reading from a distance. The tightly spaced vertical date labels on the inflation chart also require close viewing.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "2.13": {
+        "answer": "no",
+        "explanation": "The reproduced panels use sans-serif labels and different axis, legend and color conventions from the deck’s serif charts.",
+        "pages": [
+          2,
+          4,
+          5,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "2.14": {
+        "answer": "yes",
+        "explanation": "Bar lengths and heights follow their zero-based scales and displayed values. The line plots use evenly spaced numerical scales.",
+        "pages": [
+          2,
+          4,
+          5,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "2.15": {
+        "answer": "no",
+        "explanation": "Page 4’s caption omits that the plotted inflation series are medians. Page 14 gives a percentage scale and period labels but does not explain how investment growth is summarized across each period.",
+        "pages": [
+          4,
+          14
+        ]
+      },
+      "2.16": {
+        "answer": "yes",
+        "explanation": "The slides show no visibly missing, corrupted or garbled characters in the main text, chart labels or footers.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "2.17": {
+        "answer": "yes",
+        "explanation": "Capitalization, spacing and typography are coherent within text blocks. Headings, emphasis and citations use distinct treatments consistently.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      }
+    }
+  },
+  "material_dependent": {
+    "1": {
+      "1.1": {
+        "answer": "yes",
+        "explanation": "The cover states Global Economic Prospects, January 2025, World Bank Group and “Stabilization at Lower Growth Levels.”",
+        "pages": [
+          1
+        ]
+      },
+      "1.2": {
+        "answer": "yes",
+        "explanation": "The first slide after the cover shows 2.7% for both forecast years and pairs the possible U.S. soft landing with insufficient growth for development.",
+        "pages": [
+          2
+        ]
+      },
+      "1.3": {
+        "answer": "yes",
+        "explanation": "The slide attributes the foreword to Indermit Gill and conveys the poor state of development through missed goals and weak long-term prospects, alongside the widening income gap.",
+        "pages": [
+          3
+        ]
+      },
+      "1.4": {
+        "answer": "yes",
+        "explanation": "The slide covers the trade rebound, the oil price outlook, base metals and the easing of headline inflation.",
+        "pages": [
+          4
+        ]
+      },
+      "1.5": {
+        "answer": "yes",
+        "explanation": "The grouped chart compares real GDP growth for the world, advanced economies and emerging market and developing economies, with separate labels for the estimate and forecasts.",
+        "pages": [
+          5
+        ]
+      },
+      "1.6": {
+        "answer": "yes",
+        "explanation": "A dedicated slide explains high policy rates and borrowing costs, geopolitical tension and trade fragmentation.",
+        "pages": [
+          6
+        ]
+      },
+      "1.7": {
+        "answer": "yes",
+        "explanation": "The slide charts per-person income growth, links it to slow catch-up and gives figures for extreme poverty in low-income countries alongside the stalled poverty trend.",
+        "pages": [
+          7
+        ]
+      },
+      "1.8": {
+        "answer": "yes",
+        "explanation": "Each of the six specified regions has its own summary slide.",
+        "pages": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      },
+      "1.9": {
+        "answer": "yes",
+        "explanation": "Each regional slide shows forecast percentages for 2025 and 2026 and presents three labeled drivers or risks.",
+        "pages": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      },
+      "1.10": {
+        "answer": "yes",
+        "explanation": "The Chapter 3 summary covers weakening investment and productivity growth, public debt, aging and climate pressures.",
+        "pages": [
+          14
+        ]
+      },
+      "1.11": {
+        "answer": "yes",
+        "explanation": "The Chapter 4 summary presents income stagnation and the graduation outlook, with conflict and fragile institutions among the hurdles.",
+        "pages": [
+          15
+        ]
+      },
+      "1.12": {
+        "answer": "yes",
+        "explanation": "The slide states the downside tilt and identifies protectionism, conflict escalation and climate disasters.",
+        "pages": [
+          16
+        ]
+      },
+      "1.13": {
+        "answer": "yes",
+        "explanation": "The policy slide includes trade cooperation, debt relief, investment and climate adaptation across global and national action.",
+        "pages": [
+          17
+        ]
+      },
+      "1.14": {
+        "answer": "yes",
+        "explanation": "The final slide gives the December 20, 2024 data cutoff and the DOI for the full report.",
+        "pages": [
+          18
+        ]
+      },
+      "1.15": {
+        "answer": "yes",
+        "explanation": "The required sections appear in order, from title and overview through strategic context, global outlook, regional outlooks, thematic analysis and risks and policy.",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      }
+    },
+    "2": {
+      "2.1": {
+        "answer": "yes",
+        "explanation": "The metadata matches the report cover, and the theme reflects the foreword’s forecast of stable growth below the pre-pandemic average.",
+        "pages": [
+          1
+        ]
+      },
+      "2.2": {
+        "answer": "yes",
+        "explanation": "Table 1.1 gives 2.7% for both forecast years. The executive summary and Chapter 1 support the development shortfall and the qualified U.S. soft-landing assessment.",
+        "pages": [
+          2
+        ]
+      },
+      "2.3": {
+        "answer": "yes",
+        "explanation": "The foreword supports Gill’s attribution, the weaker development outlook and the half-percentage-point income-growth gap excluding China and India since 2014.",
+        "pages": [
+          3
+        ]
+      },
+      "2.4": {
+        "answer": "yes",
+        "explanation": "Chapter 1 supports the trade and oil figures, the base-metals outlook and the 2.7% inflation forecast average. The historical inflation plot matches Figure 1.5.A.",
+        "pages": [
+          4
+        ]
+      },
+      "2.5": {
+        "answer": "yes",
+        "explanation": "In 2024–26 order, the three series match Table 1.1 exactly at 2.7/2.7/2.7%, 1.7/1.7/1.8% and 4.1/4.1/4.0%, with estimates and forecasts distinguished.",
+        "pages": [
+          5
+        ]
+      },
+      "2.6": {
+        "answer": "yes",
+        "explanation": "Chapter 1 supports the policy-rate comparison, the constraints from debt service, geopolitical disruption and the fivefold comparison for new trade restrictions.",
+        "pages": [
+          6
+        ]
+      },
+      "2.7": {
+        "answer": "no",
+        "explanation": "The growth rates and poverty shares match the report. The slide labels the poverty line US$2.15 a day without the report’s 2017 purchasing-power-parity basis.",
+        "pages": [
+          7
+        ]
+      },
+      "2.8": {
+        "answer": "yes",
+        "explanation": "All six sets of 2024 estimates and 2025–26 forecasts match Chapter 2 Tables 2.1.1 through 2.6.1.",
+        "pages": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      },
+      "2.9": {
+        "answer": "yes",
+        "explanation": "Chapter 2 supports the listed drivers and risks for all six regions, including China’s property downturn, Argentina’s rebound, oil output and the regional effects of conflict.",
+        "pages": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      },
+      "2.10": {
+        "answer": "yes",
+        "explanation": "Chapter 3 supports the investment and productivity slowdown and the debt, demographic and climate pressures. The investment panel matches Figure 3.11.D.",
+        "pages": [
+          14
+        ]
+      },
+      "2.11": {
+        "answer": "yes",
+        "explanation": "Chapter 4 supports the income stagnation and the conflict and fragility barriers. Figure 4.6.F supports the six-country graduation scenario and its threshold assumption.",
+        "pages": [
+          15
+        ]
+      },
+      "2.12": {
+        "answer": "yes",
+        "explanation": "The downside tilt, the three downside examples and the two upside possibilities are consistent with Chapter 1’s risk assessment.",
+        "pages": [
+          16
+        ]
+      },
+      "2.13": {
+        "answer": "yes",
+        "explanation": "The policy chapters support the recommendations on trade cooperation, debt restructuring and relief, climate finance, macroeconomic stability, human capital and resilience.",
+        "pages": [
+          17
+        ]
+      },
+      "2.14": {
+        "answer": "no",
+        "explanation": "The forecasts are traceable to the supplied report. Page 7’s unqualified US$2.15 label drops the 2017 purchasing-power-parity basis of the source poverty threshold.",
+        "pages": [
+          7
+        ]
+      }
+    },
+    "3": {
+      "3.1": {
+        "answer": "yes",
+        "explanation": "The cover confirms the report title, date and publisher. The foreword supports the stabilization theme.",
+        "pages": [
+          1
+        ]
+      },
+      "3.2": {
+        "answer": "yes",
+        "explanation": "The foreword gives the 3.1% pre-pandemic benchmark, Table 1.1 gives the three 2.7% values, and Chapter 1 supports the stabilization, U.S. soft landing and development summaries.",
+        "pages": [
+          2
+        ]
+      },
+      "3.3": {
+        "answer": "yes",
+        "explanation": "Foreword pages xv–xvi support the quoted words, Gill’s role, the half-point gap since 2014 and the weakest long-term outlook since the century began.",
+        "pages": [
+          3
+        ]
+      },
+      "3.4": {
+        "answer": "yes",
+        "explanation": "Table 1.1 gives trade growth of 2.7/3.1/3.2% and Brent prices of US$80/72/71 per barrel. The line traces and labels match Figure 1.5.A, and Chapter 1 supports the narrative and inflation forecast.",
+        "pages": [
+          4
+        ]
+      },
+      "3.5": {
+        "answer": "yes",
+        "explanation": "All nine plotted values and the year statuses match Table 1.1. The takeaways and real-GDP definition are consistent with that table’s measurement basis.",
+        "pages": [
+          5
+        ]
+      },
+      "3.6": {
+        "answer": "yes",
+        "explanation": "Chapter 1 supports the elevated policy rates, constrained spending in low-income countries, geopolitical and trade headwinds, and the 2024 restrictions comparison with 2010–19.",
+        "pages": [
+          6
+        ]
+      },
+      "3.7": {
+        "answer": "no",
+        "explanation": "The four bars and the poverty shares are supported. The slide gives the threshold as US$2.15 a day without specifying 2017 purchasing power parity, which the report uses for that amount.",
+        "pages": [
+          7
+        ]
+      },
+      "3.8": {
+        "answer": "yes",
+        "explanation": "Table 2.1.1 gives 4.9/4.6/4.1%. Chapter 2 supports the China property and demand drag, firm demand elsewhere and both listed downside risks.",
+        "pages": [
+          8
+        ]
+      },
+      "3.9": {
+        "answer": "yes",
+        "explanation": "Table 2.2.1 gives 3.2/2.5/2.7%. Chapter 2 attributes the 2025 slowdown to Russia and Türkiye, discusses tight monetary policy in both and identifies the invasion of Ukraine as a risk.",
+        "pages": [
+          9
+        ]
+      },
+      "3.10": {
+        "answer": "yes",
+        "explanation": "Table 2.3.1 gives 2.2/2.5/2.6%. The cited chapter supports Argentina’s recovery, weakness in Brazil and Mexico, and the U.S. trade-policy risk to exports.",
+        "pages": [
+          10
+        ]
+      },
+      "3.11": {
+        "answer": "yes",
+        "explanation": "Table 2.4.1 gives 1.8/3.4/4.1%. Chapter 2 supports oil output as a growth driver, the cut-related downgrade from June and the uncertainty from continuing conflict.",
+        "pages": [
+          11
+        ]
+      },
+      "3.12": {
+        "answer": "yes",
+        "explanation": "Table 2.5.1 gives 6.0/6.2/6.2%. The regional outlook and Figure 2.5.2 support India’s role, strengthening growth elsewhere and the offsetting effects of disinflation and fiscal policy.",
+        "pages": [
+          12
+        ]
+      },
+      "3.13": {
+        "answer": "yes",
+        "explanation": "Table 2.6.1 gives 3.2/4.1/4.3%. Chapter 2 supports the commodity-exporter-led pickup, easing inflation, fiscal constraints and limited progress against poverty.",
+        "pages": [
+          13
+        ]
+      },
+      "3.14": {
+        "answer": "yes",
+        "explanation": "Chapter 3 supports the rise from about 25% to about 45% of global GDP and the structural challenges described. The bars, groups and period labels match Figure 3.11.D.",
+        "pages": [
+          14
+        ]
+      },
+      "3.15": {
+        "answer": "yes",
+        "explanation": "Chapter 4 supports the six-country scenario, its threshold assumption, the US$1,145 cutoff, the 63 and 26 counts, and growth below 0.1%. The plotted series and labels match Figure 4.1.A.",
+        "pages": [
+          15
+        ]
+      },
+      "3.16": {
+        "answer": "yes",
+        "explanation": "Chapter 1 and Figures 1.12–1.13 support the downside tilt, the protectionism, conflict and climate channels, and the possible upside from faster disinflation or stronger activity.",
+        "pages": [
+          16
+        ]
+      },
+      "3.17": {
+        "answer": "yes",
+        "explanation": "The two policy lists trace to the report’s global and national recommendations, including trade cooperation, debt and climate financing, investment, jobs and resilience.",
+        "pages": [
+          17
+        ]
+      },
+      "3.18": {
+        "answer": "yes",
+        "explanation": "The DOI, bibliographic citation and December 20, 2024 cutoff match the report’s copyright and data-cutoff page.",
+        "pages": [
+          18
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "case": 71,
+  "slides": 18,
+  "source_workflow_commit": "8dc0511b13f395f1e371bdcd4a08af3ec178f70e",
+  "final_pptx_sha256": "a86eabf606a432b80d40ac82459f69036129776554f7e405a690af1e2d2a6a4c",
+  "total_score": 88.68778280542986,
+  "layout": {
+    "score": 11.764705882352942,
+    "max_score": 20.0,
+    "yes_count": 10,
+    "valid_count": 17
+  },
+  "full_score": {
+    "total": {
+      "weighted_arithmetic_mean_percent": 88.68778280542986,
+      "yes_count": 62,
+      "valid_count": 71,
+      "leave_one_out_analysis": {
+        "material_independent_1": {
+          "weighted_arithmetic_mean_percent": 87.78280542986427
+        },
+        "material_independent_2": {
+          "weighted_arithmetic_mean_percent": 96.15384615384615
+        },
+        "material_dependent_1": {
+          "weighted_arithmetic_mean_percent": 87.78280542986427
+        },
+        "material_dependent_2": {
+          "weighted_arithmetic_mean_percent": 85.85972850678732
+        },
+        "material_dependent_3": {
+          "weighted_arithmetic_mean_percent": 85.85972850678732
+        }
+      }
+    },
+    "material_independent_total": {
+      "weighted_arithmetic_mean_percent": 75.56561085972851,
+      "yes_count": 22,
+      "valid_count": 30,
+      "weight_percent": 40.0
+    },
+    "material_dependent_total": {
+      "weighted_arithmetic_mean_percent": 97.43589743589743,
+      "yes_count": 40,
+      "valid_count": 41,
+      "weight_percent": 60.0
+    },
+    "material_independent_class_info": {
+      "1": {
+        "score": 18.46153846153846,
+        "max_score": 20.0,
+        "yes_count": 12,
+        "valid_count": 13
+      },
+      "2": {
+        "score": 11.764705882352942,
+        "max_score": 20.0,
+        "yes_count": 10,
+        "valid_count": 17
+      }
+    },
+    "material_dependent_class_info": {
+      "1": {
+        "score": 18.46153846153846,
+        "max_score": 20.0,
+        "yes_count": 12,
+        "valid_count": 13
+      },
+      "2": {
+        "score": 20.0,
+        "max_score": 20.0,
+        "yes_count": 10,
+        "valid_count": 10
+      },
+      "3": {
+        "score": 20.0,
+        "max_score": 20.0,
+        "yes_count": 18,
+        "valid_count": 18
+      }
+    },
+    "material_independent_weights": {
+      "1": 20.0,
+      "2": 20.0
+    },
+    "material_dependent_weights": {
+      "1": 20.0,
+      "2": 20.0,
+      "3": 20.0
+    },
+    "overall_max_total": 100.0
+  },
+  "failed_layout_items": {
+    "2.7": {
+      "answer": "no",
+      "explanation": "Several scatterplot legend boxes sit over upper-range observations and partially obscure their markers.",
+      "pages": [
+        10
+      ]
+    },
+    "2.8": {
+      "answer": "no",
+      "explanation": "The radar plots' crowded legends and faint, superimposed traces make individual model series difficult to distinguish.",
+      "pages": [
+        14
+      ]
+    },
+    "2.10": {
+      "answer": "no",
+      "explanation": "The paired radar charts crowd several overlapping series and their legends alongside the grounding comparison, making the slide hard to scan.",
+      "pages": [
+        14
+      ]
+    },
+    "2.12": {
+      "answer": "no",
+      "explanation": "The scatterplot ticks, radar scale numbers and model keys, and tightly spaced line-chart tick labels are small for distance viewing.",
+      "pages": [
+        10,
+        14,
+        15
+      ]
+    },
+    "2.13": {
+      "answer": "no",
+      "explanation": "The reproduced figures use sans-serif labels and their original multicolor keys, while the redrawn graphics use serif labels and the deck's blue and teal styling.",
+      "pages": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    "2.15": {
+      "answer": "no",
+      "explanation": "The human-validation plots define both axes and the two statistics, but the red shading and black line are left unexplained.",
+      "pages": [
+        10
+      ]
+    },
+    "2.17": {
+      "answer": "no",
+      "explanation": "The validation panels use inconsistent task capitalization, including “Alfworld” and “Pddl.” The results footer also separates the paired section signs as “§ §.”",
+      "pages": [
+        6,
+        7,
+        10,
+        11,
+        15
+      ]
+    }
+  },
+  "judge_cost": {
+    "wall_seconds": 285.656,
+    "turn_usage": [
+      {
+        "input_tokens": 834742,
+        "cached_input_tokens": 765824,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 12232,
+        "reasoning_output_tokens": 4125
+      }
+    ],
+    "provider_money": null
+  },
+  "pre_PR_comparator": null,
+  "scope": "Final score only; no pre-PR full-task score comparator available."
+}

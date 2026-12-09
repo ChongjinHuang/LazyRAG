@@ -186,6 +186,21 @@
       "bytes": 955785
     },
     {
+      "name": "pr1073-case071-final-assessment.json",
+      "sha256": "74b0e95bc154325f3c2150b58200c33cbeab73274df987346a11842765a5d10d",
+      "bytes": 4658
+    },
+    {
+      "name": "pr1073-case071-final-score.json",
+      "sha256": "5d3ed3246e30558ae3a326c9c9814f5642ddc8868fea96e18da4ae07ec3a0ba6",
+      "bytes": 1878
+    },
+    {
+      "name": "pr1073-case071-final-verdicts.json",
+      "sha256": "445aaf6b02f81a6b0ff88abbb7defaf82342ba6cf5b0cf3a0ddc9cac2df68175",
+      "bytes": 22562
+    },
+    {
       "name": "pr1073-case071-final.pptx",
       "sha256": "a86eabf606a432b80d40ac82459f69036129776554f7e405a690af1e2d2a6a4c",
       "bytes": 761887
@@ -194,6 +209,11 @@
       "name": "pr1073-case071-local-repair.json",
       "sha256": "d1ba545392ec6b75f3b9a378f89af1e3ef791649195b125759e987b3dbfbaca2",
       "bytes": 2644
+    },
+    {
+      "name": "pr1073-case071-original-issue.png",
+      "sha256": "23788fb9bad91dbdb4d013e2a30d12d7db8aadee34c43681480856c7c697b2e5",
+      "bytes": 929603
     },
     {
       "name": "pr1073-case071-page014.png",
@@ -221,9 +241,29 @@
       "bytes": 978105
     },
     {
+      "name": "pr1073-case145-final-assessment.json",
+      "sha256": "7991a93bea675675fdf0a3038de8095c4114216a6a2212940fc905d25e50bdc0",
+      "bytes": 4895
+    },
+    {
+      "name": "pr1073-case145-final-score.json",
+      "sha256": "c262760e52391be794fe9dbac01e7fb54fb06719c0f1536e7ca16bbb47a6fddd",
+      "bytes": 1890
+    },
+    {
+      "name": "pr1073-case145-final-verdicts.json",
+      "sha256": "365b3b0d5a173fde09c06123ce59f46c036e35c3d9602416dc6eb7b025162f9d",
+      "bytes": 25442
+    },
+    {
       "name": "pr1073-case145-final.pptx",
       "sha256": "f931b05e2747901e6f5cd56306e2b44086322081f4f669a612dfadd880818c7b",
       "bytes": 298917
+    },
+    {
+      "name": "pr1073-case145-original-issue.png",
+      "sha256": "ec486cacf48539a3916526522401c2fca15aed38255c9f1383f58250a4929e60",
+      "bytes": 976929
     },
     {
       "name": "pr1073-case145-page014.png",
@@ -249,6 +289,11 @@
       "name": "pr1073-case212-final.pptx",
       "sha256": "43c075728415beed51dd00f86cfb62773abc39c38bb517e17c9e73c78de89634",
       "bytes": 74145
+    },
+    {
+      "name": "pr1073-case212-original-issue.png",
+      "sha256": "f83c66cdb218b175009707ec5a2ec2b737489dc47973d1422ed0c34989678225",
+      "bytes": 787674
     },
     {
       "name": "pr1073-case212-page001.png",
@@ -277,13 +322,23 @@
     },
     {
       "name": "pr1073-comment-history.json",
-      "sha256": "8ada95d873827b6b6737c83c60f1a1d856694f99e4a7006ea0f473b859a8f324",
-      "bytes": 12265
+      "sha256": "76662f33d73875a59d0a34b50ca9f79febd691557b42cb1dc3b1a64fd8a4e552",
+      "bytes": 16908
+    },
+    {
+      "name": "pr1073-complete-validation-summary.json",
+      "sha256": "92b2c6c55c114c80ef2e1b0c3f516d4ee433b247f197a9f260bf1e765ee26842",
+      "bytes": 29273
     },
     {
       "name": "pr1073-stage212-after-page001.png",
       "sha256": "5a66a150ae7757f62c4932eb786415a4861d61effaa5c3f93278f712089d42d8",
       "bytes": 47009
+    },
+    {
+      "name": "pr1073-stage212-after-page002.png",
+      "sha256": "50dee28e1b243dd9680017d44b6aef2583df170a730f54a2d6d2fb0a21be27f9",
+      "bytes": 82325
     },
     {
       "name": "pr1073-stage212-after-page009.png",
@@ -365,5 +420,32 @@
       "source_workflow_commit": "09e1f8b225d7c14b94630ba4b3a8ce92a0ffa0c9",
       "production_head_unchanged": "84805bcbf1e7d1ad1a20fb9e5cbdcd211e12f694"
     }
-  ]
+  ],
+  "reported_final_artifacts": [
+    {
+      "case": 212,
+      "file": "pr1073-stage212-repaired.pptx",
+      "sha256": "16a3a8e855f5230ea228f91b832c812d41d30918b52720ccb0fa2942324f2d21",
+      "score": 65.0,
+      "layout_yes_count": 17,
+      "layout_item_count": 17
+    },
+    {
+      "case": 71,
+      "file": "pr1073-case071-final.pptx",
+      "sha256": "a86eabf606a432b80d40ac82459f69036129776554f7e405a690af1e2d2a6a4c",
+      "score": 88.68778280542986,
+      "layout_yes_count": 10,
+      "layout_item_count": 17
+    },
+    {
+      "case": 145,
+      "file": "pr1073-case145-final.pptx",
+      "sha256": "f931b05e2747901e6f5cd56306e2b44086322081f4f669a612dfadd880818c7b",
+      "score": 87.43446096387272,
+      "layout_yes_count": 11,
+      "layout_item_count": 17
+    }
+  ],
+  "complete_pr_validation": "pr1073-complete-validation-summary.json"
 }

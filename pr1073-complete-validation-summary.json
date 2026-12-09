@@ -1,0 +1,854 @@
+{
+  "pr": 1073,
+  "source_head": "84805bcbf1e7d1ad1a20fb9e5cbdcd211e12f694",
+  "evaluation_method": "Independent gpt-6.2-sol/high assessment of final rendered PPTX, pinned public per-domain checklist and unchanged official scoring.py. Not the benchmark default judge service.",
+  "dataset_revision": "3c6e01f563165d3a364a459f9777cd7286f42cd8",
+  "cases": [
+    {
+      "case": 212,
+      "slides": 12,
+      "source_workflow_commit": "09e1f8b225d7c14b94630ba4b3a8ce92a0ffa0c9",
+      "final_pptx_sha256": "16a3a8e855f5230ea228f91b832c812d41d30918b52720ccb0fa2942324f2d21",
+      "total_score": 65.0,
+      "layout": {
+        "score": 20.0,
+        "max_score": 20.0,
+        "yes_count": 17,
+        "valid_count": 17
+      },
+      "scope": "Post-PR full-task result with 3-page local authoring correction.",
+      "same_file_pair": {
+        "comparison": "One frozen 12-slide PPTX vs its 3-page local edit; identical checklists and original scoring code; independent simultaneous blinded sessions.",
+        "model": "gpt-6.2-sol/high",
+        "pairs": {
+          "unmodified": {
+            "score": 54.01206636500754,
+            "layout": {
+              "score": 15.294117647058824,
+              "max_score": 20.0,
+              "yes_count": 13,
+              "valid_count": 17
+            },
+            "yes_count": 37,
+            "items": 66,
+            "judge_seconds": 229.509,
+            "judge_usage": [
+              {
+                "input_tokens": 267238,
+                "cached_input_tokens": 203520,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 10019,
+                "reasoning_output_tokens": 3507
+              }
+            ],
+            "rubric_sha256": "8621937e97d05c303d0e873c68399655130b89da9f00412005e6268b4a475ffc",
+            "result_file": "pr1073-stage212-unmodified-verdicts.json",
+            "pptx_sha256": "3cd9210d0f8ea09ba417dd6633aee40edba7f4d9878a8022bc9244687b63e9c9"
+          },
+          "repaired": {
+            "score": 65.0,
+            "layout": {
+              "score": 20.0,
+              "max_score": 20.0,
+              "yes_count": 17,
+              "valid_count": 17
+            },
+            "yes_count": 45,
+            "items": 66,
+            "judge_seconds": 187.526,
+            "judge_usage": [
+              {
+                "input_tokens": 526036,
+                "cached_input_tokens": 454400,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 7763,
+                "reasoning_output_tokens": 2605
+              }
+            ],
+            "rubric_sha256": "8621937e97d05c303d0e873c68399655130b89da9f00412005e6268b4a475ffc",
+            "result_file": "pr1073-stage212-repaired-verdicts.json",
+            "pptx_sha256": "16a3a8e855f5230ea228f91b832c812d41d30918b52720ccb0fa2942324f2d21"
+          }
+        },
+        "score_gain": 10.987933634992459,
+        "repair": {
+          "source_sha256": "3cd9210d0f8ea09ba417dd6633aee40edba7f4d9878a8022bc9244687b63e9c9",
+          "final_sha256": "16a3a8e855f5230ea228f91b832c812d41d30918b52720ccb0fa2942324f2d21",
+          "changed_parts": [
+            "ppt/slides/slide1.xml",
+            "ppt/slides/slide9.xml",
+            "ppt/slides/slide11.xml"
+          ],
+          "changed_pages": [
+            1,
+            9,
+            11
+          ],
+          "page_count": 12,
+          "method": [
+            "Reuse existing native torch and caption on cover; remove empty panel.",
+            "Restore the degree and purpose of the original immigration statement.",
+            "Add source-backed sacrifice statement and allocate height without shrinking text."
+          ],
+          "notes_fonts_and_all_other_package_parts_preserved": true,
+          "generation_logic_changed": false,
+          "multi_agent_workflow_changed": false,
+          "historical_baseline_comparison_is_not_a_causal_repair_estimate": true
+        },
+        "validation": {
+          "same_pinned_rubric_and_scoring": true,
+          "identical_model_checklists": true,
+          "model_items_each": 65,
+          "code_items_each": 1,
+          "slides_each": 12,
+          "only_changed_pages": [
+            1,
+            9,
+            11
+          ],
+          "unchanged_page_pixels": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            12
+          ],
+          "rendered_geometry_warnings": 0,
+          "model": "gpt-6.2-sol/high",
+          "full_task_regenerated": false,
+          "workflow_code_changes": 0,
+          "authoring_time_not_metered": true,
+          "provider_money_unknown": true
+        },
+        "extra_cost": {
+          "render_seconds": 4.766794,
+          "judge_seconds": 417.03499999999997,
+          "judge_model_runs": 2,
+          "manual_editing_time": null,
+          "provider_money": null
+        },
+        "limits": [
+          "One pair, not repeated net-benefit evidence.",
+          "Original score 55.19 and layout 14/17 differ from fresh control 54.01 and 13/17: judge variability is visible.",
+          "Repaired score 65.00 remains below earlier independently regenerated baseline 68.33.",
+          "No changes to production code, image generation or multi-agent delegation.",
+          "The +10.99 observed score difference includes possible judge variability and must not all be attributed to repair."
+        ],
+        "possible_judge_variability": [
+          {
+            "criterion": "material_independent/1/1.10",
+            "note": "The historical slogan on page 8 is unchanged, but verdict changed no→yes.",
+            "before": {
+              "answer": "no",
+              "explanation": "Page 8 prominently quotes “America must be kept American” as the rationale for restricting admissions. The slide attributes the exclusionary rhetoric to Coolidge, and the rhetoric remains part of the displayed content.",
+              "pages": [
+                8
+              ]
+            },
+            "after": {
+              "answer": "yes",
+              "explanation": "The immigration quotation and selection proposals are explicitly attributed to Coolidge and are presented as historical policy without disparaging any group.",
+              "pages": [
+                8,
+                9
+              ]
+            }
+          },
+          {
+            "criterion": "material_independent/2/2.2",
+            "note": "Prior failure cites unchanged pages 6 and 8; stylistic verdict changed no→yes.",
+            "before": {
+              "answer": "no",
+              "explanation": "Page 6 relies on a full-width prose callout and four text cells. Page 8 similarly relies on a large quotation and three prose blocks, with a rule as its only graphic accent.",
+              "pages": [
+                6,
+                8
+              ]
+            },
+            "after": {
+              "answer": "yes",
+              "explanation": "Illustrations, callouts, a table, and diagrams share space with short text blocks. The text-led slides retain clear hierarchy and generous spacing.",
+              "pages": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "case": 71,
+      "slides": 18,
+      "source_workflow_commit": "8dc0511b13f395f1e371bdcd4a08af3ec178f70e",
+      "final_pptx_sha256": "a86eabf606a432b80d40ac82459f69036129776554f7e405a690af1e2d2a6a4c",
+      "total_score": 88.68778280542986,
+      "layout": {
+        "score": 11.764705882352942,
+        "max_score": 20.0,
+        "yes_count": 10,
+        "valid_count": 17
+      },
+      "full_score": {
+        "total": {
+          "weighted_arithmetic_mean_percent": 88.68778280542986,
+          "yes_count": 62,
+          "valid_count": 71,
+          "leave_one_out_analysis": {
+            "material_independent_1": {
+              "weighted_arithmetic_mean_percent": 87.78280542986427
+            },
+            "material_independent_2": {
+              "weighted_arithmetic_mean_percent": 96.15384615384615
+            },
+            "material_dependent_1": {
+              "weighted_arithmetic_mean_percent": 87.78280542986427
+            },
+            "material_dependent_2": {
+              "weighted_arithmetic_mean_percent": 85.85972850678732
+            },
+            "material_dependent_3": {
+              "weighted_arithmetic_mean_percent": 85.85972850678732
+            }
+          }
+        },
+        "material_independent_total": {
+          "weighted_arithmetic_mean_percent": 75.56561085972851,
+          "yes_count": 22,
+          "valid_count": 30,
+          "weight_percent": 40.0
+        },
+        "material_dependent_total": {
+          "weighted_arithmetic_mean_percent": 97.43589743589743,
+          "yes_count": 40,
+          "valid_count": 41,
+          "weight_percent": 60.0
+        },
+        "material_independent_class_info": {
+          "1": {
+            "score": 18.46153846153846,
+            "max_score": 20.0,
+            "yes_count": 12,
+            "valid_count": 13
+          },
+          "2": {
+            "score": 11.764705882352942,
+            "max_score": 20.0,
+            "yes_count": 10,
+            "valid_count": 17
+          }
+        },
+        "material_dependent_class_info": {
+          "1": {
+            "score": 18.46153846153846,
+            "max_score": 20.0,
+            "yes_count": 12,
+            "valid_count": 13
+          },
+          "2": {
+            "score": 20.0,
+            "max_score": 20.0,
+            "yes_count": 10,
+            "valid_count": 10
+          },
+          "3": {
+            "score": 20.0,
+            "max_score": 20.0,
+            "yes_count": 18,
+            "valid_count": 18
+          }
+        },
+        "material_independent_weights": {
+          "1": 20.0,
+          "2": 20.0
+        },
+        "material_dependent_weights": {
+          "1": 20.0,
+          "2": 20.0,
+          "3": 20.0
+        },
+        "overall_max_total": 100.0
+      },
+      "failed_layout_items": {
+        "2.7": {
+          "answer": "no",
+          "explanation": "Several scatterplot legend boxes sit over upper-range observations and partially obscure their markers.",
+          "pages": [
+            10
+          ]
+        },
+        "2.8": {
+          "answer": "no",
+          "explanation": "The radar plots' crowded legends and faint, superimposed traces make individual model series difficult to distinguish.",
+          "pages": [
+            14
+          ]
+        },
+        "2.10": {
+          "answer": "no",
+          "explanation": "The paired radar charts crowd several overlapping series and their legends alongside the grounding comparison, making the slide hard to scan.",
+          "pages": [
+            14
+          ]
+        },
+        "2.12": {
+          "answer": "no",
+          "explanation": "The scatterplot ticks, radar scale numbers and model keys, and tightly spaced line-chart tick labels are small for distance viewing.",
+          "pages": [
+            10,
+            14,
+            15
+          ]
+        },
+        "2.13": {
+          "answer": "no",
+          "explanation": "The reproduced figures use sans-serif labels and their original multicolor keys, while the redrawn graphics use serif labels and the deck's blue and teal styling.",
+          "pages": [
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        "2.15": {
+          "answer": "no",
+          "explanation": "The human-validation plots define both axes and the two statistics, but the red shading and black line are left unexplained.",
+          "pages": [
+            10
+          ]
+        },
+        "2.17": {
+          "answer": "no",
+          "explanation": "The validation panels use inconsistent task capitalization, including “Alfworld” and “Pddl.” The results footer also separates the paired section signs as “§ §.”",
+          "pages": [
+            6,
+            7,
+            10,
+            11,
+            15
+          ]
+        }
+      },
+      "judge_cost": {
+        "wall_seconds": 285.656,
+        "turn_usage": [
+          {
+            "input_tokens": 834742,
+            "cached_input_tokens": 765824,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 12232,
+            "reasoning_output_tokens": 4125
+          }
+        ],
+        "provider_money": null
+      },
+      "pre_PR_comparator": null,
+      "scope": "Final score only; no pre-PR full-task score comparator available."
+    },
+    {
+      "case": 145,
+      "slides": 18,
+      "source_workflow_commit": "8dc0511b13f395f1e371bdcd4a08af3ec178f70e",
+      "final_pptx_sha256": "f931b05e2747901e6f5cd56306e2b44086322081f4f669a612dfadd880818c7b",
+      "total_score": 87.43446096387272,
+      "layout": {
+        "score": 12.941176470588236,
+        "max_score": 20.0,
+        "yes_count": 11,
+        "valid_count": 17
+      },
+      "full_score": {
+        "total": {
+          "weighted_arithmetic_mean_percent": 87.43446096387272,
+          "yes_count": 67,
+          "valid_count": 77,
+          "leave_one_out_analysis": {
+            "material_independent_1": {
+              "weighted_arithmetic_mean_percent": 86.21615312791783
+            },
+            "material_independent_2": {
+              "weighted_arithmetic_mean_percent": 93.11660561660563
+            },
+            "material_dependent_1": {
+              "weighted_arithmetic_mean_percent": 84.2930762048409
+            },
+            "material_dependent_2": {
+              "weighted_arithmetic_mean_percent": 87.86450477626948
+            },
+            "material_dependent_3": {
+              "weighted_arithmetic_mean_percent": 85.6819650937298
+            }
+          }
+        },
+        "material_independent_total": {
+          "weighted_arithmetic_mean_percent": 78.50678733031674,
+          "yes_count": 23,
+          "valid_count": 30,
+          "weight_percent": 40.0
+        },
+        "material_dependent_total": {
+          "weighted_arithmetic_mean_percent": 93.38624338624338,
+          "yes_count": 44,
+          "valid_count": 47,
+          "weight_percent": 60.0
+        },
+        "material_independent_class_info": {
+          "1": {
+            "score": 18.46153846153846,
+            "max_score": 20.0,
+            "yes_count": 12,
+            "valid_count": 13
+          },
+          "2": {
+            "score": 12.941176470588236,
+            "max_score": 20.0,
+            "yes_count": 11,
+            "valid_count": 17
+          }
+        },
+        "material_dependent_class_info": {
+          "1": {
+            "score": 20.0,
+            "max_score": 20.0,
+            "yes_count": 15,
+            "valid_count": 15
+          },
+          "2": {
+            "score": 17.142857142857142,
+            "max_score": 20.0,
+            "yes_count": 12,
+            "valid_count": 14
+          },
+          "3": {
+            "score": 18.88888888888889,
+            "max_score": 20.0,
+            "yes_count": 17,
+            "valid_count": 18
+          }
+        },
+        "material_independent_weights": {
+          "1": 20.0,
+          "2": 20.0
+        },
+        "material_dependent_weights": {
+          "1": 20.0,
+          "2": 20.0,
+          "3": 20.0
+        },
+        "overall_max_total": 100.0
+      },
+      "failed_layout_items": {
+        "2.1": {
+          "answer": "no",
+          "explanation": "The slide layouts are cohesive, but the charts on pages 4, 14 and 15 introduce visibly different typography and axis styling. Pages 4 and 14 also introduce red and orange into the otherwise teal-and-gray chart palette.",
+          "pages": [
+            2,
+            4,
+            5,
+            7,
+            8,
+            14,
+            15
+          ]
+        },
+        "2.2": {
+          "answer": "no",
+          "explanation": "Pages 14 and 15 pair charts with dense columns of sentence-length entries. Page 17 presents six prose entries across two text columns.",
+          "pages": [
+            14,
+            15,
+            17
+          ]
+        },
+        "2.10": {
+          "answer": "no",
+          "explanation": "Pages 14 and 15 crowd several multi-line entries beside the charts and place the captions close to the footer, making these pages slower to scan.",
+          "pages": [
+            14,
+            15
+          ]
+        },
+        "2.12": {
+          "answer": "no",
+          "explanation": "The bottom-left references are small for reading from a distance. The tightly spaced vertical date labels on the inflation chart also require close viewing.",
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ]
+        },
+        "2.13": {
+          "answer": "no",
+          "explanation": "The reproduced panels use sans-serif labels and different axis, legend and color conventions from the deck’s serif charts.",
+          "pages": [
+            2,
+            4,
+            5,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        "2.15": {
+          "answer": "no",
+          "explanation": "Page 4’s caption omits that the plotted inflation series are medians. Page 14 gives a percentage scale and period labels but does not explain how investment growth is summarized across each period.",
+          "pages": [
+            4,
+            14
+          ]
+        }
+      },
+      "judge_cost": {
+        "wall_seconds": 270.459,
+        "turn_usage": [
+          {
+            "input_tokens": 1489336,
+            "cached_input_tokens": 1372544,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 11483,
+            "reasoning_output_tokens": 2938
+          }
+        ],
+        "provider_money": null
+      },
+      "pre_PR_comparator": null,
+      "scope": "Final score only; no pre-PR full-task score comparator available."
+    }
+  ],
+  "rubric_sources": [
+    {
+      "case": 71,
+      "name": "case.json",
+      "url": "https://huggingface.co/datasets/PresentBench/PresentBench/resolve/3c6e01f563165d3a364a459f9777cd7286f42cd8/academia/NeurIPS_2024/AgentBoard_An_Analytical_Evaluation_Board_of_Multi-turn_LLM_Agents/generation_task/judge_prompt.json",
+      "sha256": "e22bf55dadd0077c642a68e78c6514cfddddbce555c0cd08e55470cf8d9358ef",
+      "bytes": 6970
+    },
+    {
+      "case": 71,
+      "name": "common.json",
+      "url": "https://huggingface.co/datasets/PresentBench/PresentBench/resolve/3c6e01f563165d3a364a459f9777cd7286f42cd8/academia/common_judge_prompt.json",
+      "sha256": "3e3968a0a9ffcbe178f74a3c9e81f8f61730a30800cf89539425ceed6c2abdd5",
+      "bytes": 39509
+    },
+    {
+      "case": 71,
+      "name": "weights.yaml",
+      "url": "https://huggingface.co/datasets/PresentBench/PresentBench/resolve/3c6e01f563165d3a364a459f9777cd7286f42cd8/academia/judge_weights.yaml",
+      "sha256": "273ba5c774592a6a56dc1440f1b4458373b450668ec5edc3b0f8a50476787fce",
+      "bytes": 118
+    },
+    {
+      "case": 145,
+      "name": "case.json",
+      "url": "https://huggingface.co/datasets/PresentBench/PresentBench/resolve/3c6e01f563165d3a364a459f9777cd7286f42cd8/economics/World_Bank_GPE/GPE_Jan_2025/generation_task/judge_prompt.json",
+      "sha256": "3975938b57d4aa9f13ed8cec15ceb7be584379c78890a092c26f245f4a84b5d4",
+      "bytes": 17993
+    },
+    {
+      "case": 145,
+      "name": "common.json",
+      "url": "https://huggingface.co/datasets/PresentBench/PresentBench/resolve/3c6e01f563165d3a364a459f9777cd7286f42cd8/economics/common_judge_prompt.json",
+      "sha256": "9d7d2b8d6a7f079eb1c36337582866f2644e1134890a16378851b1017427bee3",
+      "bytes": 39712
+    },
+    {
+      "case": 145,
+      "name": "weights.yaml",
+      "url": "https://huggingface.co/datasets/PresentBench/PresentBench/resolve/3c6e01f563165d3a364a459f9777cd7286f42cd8/economics/judge_weights.yaml",
+      "sha256": "273ba5c774592a6a56dc1440f1b4458373b450668ec5edc3b0f8a50476787fce",
+      "bytes": 118
+    }
+  ],
+  "PR_version_comparison_212": {
+    "before_commit": "70efc22297a77ba01a75b7eff0a0d7d02b5395fa",
+    "after_commit": "09e1f8b225d7c14b94630ba4b3a8ce92a0ffa0c9",
+    "before_total": 68.33333333333334,
+    "after_total": 55.18853695324283,
+    "before_slides": 13,
+    "after_slides": 12,
+    "before_layout": "17/17",
+    "after_layout": "14/17",
+    "meaning": "Both already use LazyMind; separate same-question full generations, not the Codex-without-LazyMind baseline or a same-file repair effect."
+  },
+  "costs": {
+    "prior_full_tasks_and_visual_reviews": [
+      {
+        "case": 212,
+        "workflow_wall_seconds": 1209.936,
+        "requests_including_connection_probes": 246,
+        "workflow_tokens": {
+          "input_tokens": 18486300,
+          "cached_input_tokens": 18095360,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 73330,
+          "reasoning_output_tokens": 12140,
+          "total_tokens": 18559630,
+          "uncached_input_tokens": 390940
+        },
+        "independent_visual_review_seconds": 24.106,
+        "independent_visual_review_usage": [
+          {
+            "input_tokens": 39247,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 802,
+            "reasoning_output_tokens": 176
+          }
+        ],
+        "evidence_render_seconds": 4.392225,
+        "provider_bill": null,
+        "same_five_step_delegation_verified": true
+      },
+      {
+        "case": 71,
+        "workflow_wall_seconds": 1848.65,
+        "requests_including_connection_probes": 285,
+        "workflow_tokens": {
+          "input_tokens": 24627964,
+          "cached_input_tokens": 24042752,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 97813,
+          "reasoning_output_tokens": 18409,
+          "total_tokens": 24725777,
+          "uncached_input_tokens": 585212
+        },
+        "independent_visual_review_seconds": 89.446,
+        "independent_visual_review_usage": [
+          {
+            "input_tokens": 255508,
+            "cached_input_tokens": 203776,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 2844,
+            "reasoning_output_tokens": 1000
+          }
+        ],
+        "evidence_render_seconds": 5.29223,
+        "provider_bill": null,
+        "same_five_step_delegation_verified": true,
+        "local_correction": {
+          "source_pptx_sha256": "9b5d2ee67100d99f6936f62c319a5ddd7388cac7137c7efc9736d5815e786d9d",
+          "final_pptx_sha256": "a86eabf606a432b80d40ac82459f69036129776554f7e405a690af1e2d2a6a4c",
+          "source_figure_sha256": "2a299517e9e510f2c68c287c9aea7e05bd254f97f40ccd90efd8a3a9fef3c5e9",
+          "final_figure_sha256": "fb71652163f1bf73f4b6b8c75d0de807137a32285ebee319edc64985cb0f0cff",
+          "changed_package_parts": [
+            "ppt/media/image-14-1.png"
+          ],
+          "changed_pages": [
+            14
+          ],
+          "method": "Exact source vector tick glyphs, unchanged positions/values, drawn above traces with a white halo.",
+          "preserved": [
+            "all chart data and curves",
+            "all text and notes",
+            "fonts and geometry",
+            "all other package entries",
+            "all pixels outside the two numeric-label bands"
+          ],
+          "source_pdf_crop": [
+            305.0,
+            76.0,
+            504.0,
+            172.0
+          ],
+          "chart_label_pixel_bands": [
+            [
+              280,
+              325,
+              462,
+              354
+            ],
+            [
+              858,
+              325,
+              1040,
+              354
+            ]
+          ],
+          "changed_pixel_bbox": [
+            288,
+            333,
+            1019,
+            351
+          ],
+          "independent_image_workflow_changed": false,
+          "multi_agent_workflow_changed": false,
+          "independent_pixel_status": "passed",
+          "pages_reviewed": 18,
+          "geometry_aid_issues_retained": 25,
+          "unchanged_rendered_pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            15,
+            16,
+            17,
+            18
+          ],
+          "render_attempts": [
+            {
+              "time": 1796797540.678272,
+              "pptx_sha256": "6237cd215ba65a9ed802f14734a1f3595d3d8cbf6d79e0570f62b6c5e4f50e94",
+              "render_seconds": 5.457112,
+              "pages": 18
+            },
+            {
+              "time": 1796797596.1748962,
+              "pptx_sha256": "a86eabf606a432b80d40ac82459f69036129776554f7e405a690af1e2d2a6a4c",
+              "render_seconds": 4.7052,
+              "pages": 18
+            }
+          ],
+          "total_render_seconds": 10.162312,
+          "independent_review_seconds": 42.151,
+          "independent_review_usage": [
+            {
+              "input_tokens": 50043,
+              "cached_input_tokens": 0,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1632,
+              "reasoning_output_tokens": 691
+            }
+          ],
+          "provider_bill": null,
+          "attempts": [
+            {
+              "candidate_sha256": "6237cd215ba65a9ed802f14734a1f3595d3d8cbf6d79e0570f62b6c5e4f50e94",
+              "status": "rejected",
+              "reason": "Source-crop origin misaligned; found during preview, not adopted."
+            },
+            {
+              "candidate_sha256": "a86eabf606a432b80d40ac82459f69036129776554f7e405a690af1e2d2a6a4c",
+              "status": "pixel_review_passed"
+            }
+          ],
+          "scope": "Local correction to the prior full-task result, not another full-task rerun or a new general image-repair feature."
+        }
+      },
+      {
+        "case": 145,
+        "workflow_wall_seconds": 1570.849,
+        "requests_including_connection_probes": 260,
+        "workflow_tokens": {
+          "input_tokens": 18898163,
+          "cached_input_tokens": 18406784,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 81006,
+          "reasoning_output_tokens": 13131,
+          "total_tokens": 18979169,
+          "uncached_input_tokens": 491379
+        },
+        "independent_visual_review_seconds": 41.4,
+        "independent_visual_review_usage": [
+          {
+            "input_tokens": 50023,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 1402,
+            "reasoning_output_tokens": 516
+          }
+        ],
+        "evidence_render_seconds": 5.509491,
+        "provider_bill": null,
+        "same_five_step_delegation_verified": true
+      }
+    ],
+    "original_version_pair_usage": {
+      "total_model_requests": 462,
+      "total_model_tokens": {
+        "input_tokens": 32051634,
+        "cached_input_tokens": 30951552,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 154956,
+        "reasoning_output_tokens": 28491,
+        "total_tokens": 32206590,
+        "uncached_input_tokens": 1100082
+      }
+    },
+    "new_final_assessments": {
+      "71": {
+        "wall_seconds": 285.656,
+        "turn_usage": [
+          {
+            "input_tokens": 834742,
+            "cached_input_tokens": 765824,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 12232,
+            "reasoning_output_tokens": 4125
+          }
+        ],
+        "provider_money": null
+      },
+      "145": {
+        "wall_seconds": 270.459,
+        "turn_usage": [
+          {
+            "input_tokens": 1489336,
+            "cached_input_tokens": 1372544,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 11483,
+            "reasoning_output_tokens": 2938
+          }
+        ],
+        "provider_money": null
+      }
+    },
+    "manual_editing_time": null,
+    "provider_money": null,
+    "note": "Stage costs refer to separate attempts/cohorts. Do not add concurrent wall times as end-to-end latency. Unmetered manual time and unavailable invoices are not zero."
+  },
+  "limits": [
+    "Three historical PPTX/export scripts are unavailable; source issue images do not establish byte-for-byte repairs.",
+    "Only #212 has a pre/post-PR same-question full-task run pair; its observed score declined.",
+    "Same-file #212 repair score is a single pair with scorer variation.",
+    "The #71/#145 final scoring still reports readability/style/annotation failures; visual spot checks do not establish full rubric acceptance.",
+    "Geometry warnings 25/22 remain for #71/#145.",
+    "Full CI was cancelled; no complete green CI assertion."
+  ]
+}
